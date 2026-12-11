@@ -1,0 +1,198 @@
+{
+  "id": "2002-akshardham",
+  "slug": "2002-akshardham",
+  "title": {
+    "en": "2002 Akshardham Temple Attack",
+    "hi": "2002 अक्षरधाम मंदिर हमला"
+  },
+  "date": "2002-09-24",
+  "endDate": "2002-09-25",
+  "time": "16:45 IST",
+  "location": {
+    "exactLocation": {
+      "en": "Swaminarayan Akshardham Complex",
+      "hi": "स्वामीनारायण अक्षरधाम परिसर"
+    },
+    "city": {
+      "en": "Gandhinagar",
+      "hi": "गांधीनगर"
+    },
+    "state": {
+      "en": "Gujarat",
+      "hi": "गुजरात"
+    },
+    "lat": 23.2289,
+    "lng": 72.6742
+  },
+  "type": "Armed Assault",
+  "summary": {
+    "en": "Two armed militants attacked visitors at the Akshardham temple complex in Gandhinagar before being neutralized by NSG commandos; 31 civilians and security personnel were killed.",
+    "hi": "गांधीनगर के अक्षरधाम मंदिर परिसर में दो हथियारबंद आतंकवादियों ने श्रद्धालुओं पर हमला किया, जिन्हें एनएसजी कमांडो ने मार गिराया; 31 नागरिक और सुरक्षाकर्मी मारे गए।"
+  },
+  "background": {
+    "en": "Late on the afternoon of 24 September 2002, two armed attackers entered the Akshardham complex in Gandhinagar and opened fire on visitors and temple staff.",
+    "hi": "24 सितंबर 2002 की दोपहर बाद दो हथियारबंद हमलावरों ने गांधीनगर स्थित अक्षरधाम परिसर में प्रवेश कर श्रद्धालुओं और कर्मचारियों पर गोलीबारी की।"
+  },
+  "timeline": [
+    {
+      "time": "24 Sep, ~16:45 IST",
+      "title": {
+        "en": "Attackers enter temple complex",
+        "hi": "हमलावरों का मंदिर परिसर में प्रवेश"
+      },
+      "description": {
+        "en": "Two armed attackers scale the perimeter and fire upon visitors inside the complex.",
+        "hi": "दो हथियारबंद हमलावरों ने परिसर में घुसकर श्रद्धालुओं पर गोलीबारी की।"
+      }
+    },
+    {
+      "time": "25 Sep, Early Morning",
+      "title": {
+        "en": "NSG ends siege",
+        "hi": "एनएसजी ने घेराबंदी समाप्त की"
+      },
+      "description": {
+        "en": "National Security Guard commandos conclude Operation Vajra Shakti, killing both attackers.",
+        "hi": "एनएसजी कमांडो ने ऑपरेशन वज्र शक्ति के तहत दोनों हमलावरों को मार गिराया।"
+      }
+    }
+  ],
+  "casualties": {
+    "totalVictimsKilled": {
+      "exact": 31,
+      "note": {
+        "en": "31 civilians and security personnel killed (33 total including 2 attackers).",
+        "hi": "31 नागरिक और सुरक्षाकर्मी मारे गए (2 हमलावरों सहित कुल 33)।"
+      }
+    },
+    "attackers": {
+      "exact": 2
+    },
+    "injured": {
+      "min": 80,
+      "max": 86
+    }
+  },
+  "responsibility": {
+    "name": {
+      "en": "Lashkar-e-Taiba / Jaish-e-Mohammed (Alleged)",
+      "hi": "लश्कर-ए-तैयबा / जैश-ए-मोहम्मद (आरोपित)"
+    },
+    "status": "Alleged",
+    "details": {
+      "en": "While the two attackers were killed on site, the Supreme Court of India in 2014 acquitted all six men convicted by lower courts, citing an incompetent investigation.",
+      "hi": "दोनों हमलावर मौके पर मारे गए, परंतु 2014 में सर्वोच्च न्यायालय ने निचली अदालतों द्वारा दोषी ठहराए गए सभी छह लोगों को बरी कर दिया।"
+    }
+  },
+  "legal": {
+    "investigation": {
+      "en": "Investigated by Gujarat Police and ATS.",
+      "hi": "गुजरात पुलिस और एटीएस द्वारा जाँच की गई।"
+    },
+    "trial": {
+      "en": "In 2006, a special POTA court convicted six men (three sentenced to death), upheld by the Gujarat High Court in 2010.",
+      "hi": "2006 में विशेष पोटा अदालत ने छह लोगों को दोषी ठहराया (तीन को मृत्युदंड), जिसे 2010 में गुजरात उच्च न्यायालय ने बरकरार रखा।"
+    },
+    "verdict": {
+      "en": "On 16 May 2014, the Supreme Court of India acquitted all six accused, criticizing the police investigation and holding that confessions were invalid.",
+      "hi": "16 मई 2014 को सर्वोच्च न्यायालय ने सभी छह आरोपियों को बरी कर दिया और जाँच में गंभीर खामियों की आलोचना की।"
+    },
+    "statusAsOf": "2014-05-16"
+  },
+  "heroes": [],
+  "aftermath": {
+    "en": "The 2014 Supreme Court acquittal became a landmark precedent regarding due process and custodial confessions in anti-terror prosecutions.",
+    "hi": "2014 का सर्वोच्च न्यायालय का फैसला आतंकवाद-रोधी मुकदमों में निष्पक्ष जाँच और न्यायिक प्रक्रिया के लिए एक महत्वपूर्ण नज़ीर बना।"
+  },
+  "images": [
+    {
+      "src": "/images/2002-akshardham/akshardham-gandhinagar.jpg",
+      "alt": {
+        "en": "Swaminarayan Akshardham complex in Gandhinagar",
+        "hi": "गांधीनगर स्थित स्वामीनारायण अक्षरधाम परिसर"
+      },
+      "caption": {
+        "en": "Swaminarayan Akshardham complex in Gandhinagar, Gujarat, site of the 24–25 September 2002 attack.",
+        "hi": "स्वामीनारायण अक्षरधाम परिसर, गांधीनगर, जहाँ 24–25 सितंबर 2002 को हमला हुआ।"
+      },
+      "credit": "Harsh4101991",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Akshardham_Gandhinagar_Gujarat.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Adambhai Sulemanbhai Ajmeri & Ors. v. State of Gujarat (Supreme Court Acquittal, 16 May 2014)",
+      "publisher": "Supreme Court of India / Indian Kanoon",
+      "url": "https://indiankanoon.org/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Akshardham Temple attack — Event & Legal Summary",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Akshardham_Temple_attack",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "lastVerified": "2026-12-08",
+  "verified": true,
+  "people": [
+    {
+      "name": {
+        "en": "Adambhai Sulemanbhai Ajmeri",
+        "hi": "आदमभाई सुलेमानभाई अजमेरी"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Tried in POTA case",
+        "hi": "पोटा मामले में मुकदमा चलाया गया"
+      },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "Acquitted by the Supreme Court of India on 16 May 2014 (along with five other co-accused), setting aside lower court convictions.",
+        "hi": "16 मई 2014 को सर्वोच्च न्यायालय द्वारा (पाँच अन्य सह-आरोपियों सहित) बरी; निचली अदालतों के फैसले रद्द।"
+      },
+      "sources": [
+        "Supreme Court Judgment (16 May 2014)"
+      ]
+    },
+    {
+      "name": {
+        "en": "Shanumiya Miyamiyabhai Qadri",
+        "hi": "शानुमिया मियामियाभाई कादरी"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Tried in POTA case",
+        "hi": "पोटा मामले में मुकदमा चलाया गया"
+      },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "Acquitted by the Supreme Court of India on 16 May 2014.",
+        "hi": "16 मई 2014 को सर्वोच्च न्यायालय द्वारा बरी।"
+      },
+      "sources": [
+        "Supreme Court Judgment (16 May 2014)"
+      ]
+    },
+    {
+      "name": {
+        "en": "Abdul Qayum",
+        "hi": "अब्दुल कय्यूम"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Tried in POTA case",
+        "hi": "पोटा मामले में मुकदमा चलाया गया"
+      },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "Acquitted by the Supreme Court of India on 16 May 2014.",
+        "hi": "16 मई 2014 को सर्वोच्च न्यायालय द्वारा बरी।"
+      },
+      "sources": [
+        "Supreme Court Judgment (16 May 2014)"
+      ]
+    }
+  ]
+}

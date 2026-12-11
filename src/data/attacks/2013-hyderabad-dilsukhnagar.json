@@ -1,0 +1,135 @@
+{
+  "id": "2013-hyderabad-dilsukhnagar",
+  "slug": "2013-hyderabad-dilsukhnagar",
+  "title": {
+    "en": "2013 Hyderabad Dilsukhnagar Twin Blasts",
+    "hi": "2013 हैदराबाद दिलसुखनगर दोहरे बम धमाके"
+  },
+  "date": "2013-02-21",
+  "time": "18:58 IST",
+  "location": {
+    "exactLocation": { "en": "Dilsukhnagar (near Konark Theatre and Venkatadri Theatre bus stop)", "hi": "दिलसुखनगर (कोणार्क थिएटर और वेंकटाद्रि थिएटर बस स्टॉप के पास)" },
+    "city": { "en": "Hyderabad", "hi": "हैदराबाद" },
+    "state": { "en": "Telangana", "hi": "तेलंगाना" },
+    "lat": 17.3688,
+    "lng": 78.5247
+  },
+  "type": "Bombing",
+  "summary": {
+    "en": "Two bicycle-mounted bombs exploded minutes apart in Dilsukhnagar, Hyderabad on 21 February 2013, killing 18 people and injuring 131.",
+    "hi": "21 फरवरी 2013 को हैदराबाद के दिलसुखनगर में कुछ मिनटों के अंतराल पर दो साइकिल बम विस्फोट हुए, जिनमें 18 लोगों की मृत्यु हुई और 131 घायल हुए।"
+  },
+  "timeline": [
+    {
+      "time": "21 Feb, 18:58–19:01 IST",
+      "title": { "en": "Twin blasts in Dilsukhnagar", "hi": "दिलसुखनगर में दोहरे विस्फोट" },
+      "description": {
+        "en": "First blast occurred near an eatery opposite Konark Theatre, followed three minutes later by a second blast near the Venkatadri Theatre bus stop.",
+        "hi": "पहला धमाका कोणार्क थिएटर के सामने और दूसरा तीन मिनट बाद वेंकटाद्रि थिएटर बस स्टॉप के पास हुआ।"
+      }
+    }
+  ],
+  "casualties": {
+    "totalVictimsKilled": { "exact": 18 },
+    "injured": { "exact": 131 }
+  },
+  "responsibility": {
+    "name": { "en": "Indian Mujahideen (IM)", "hi": "इंडियन मुजाहिदीन (IM)" },
+    "status": "Court-proven",
+    "details": {
+      "en": "A special NIA court convicted five Indian Mujahideen operatives in December 2016 and sentenced them to death; the High Court upheld the death sentences.",
+      "hi": "दिसंबर 2016 में विशेष एनआईए अदालत ने इंडियन मुजाहिदीन के पाँच आरोपियों को दोषी ठहराकर मृत्युदंड सुनाया; उच्च न्यायालय ने सजा बरकरार रखी।"
+    }
+  },
+  "legal": {
+    "investigation": {
+      "en": "Investigated by the National Investigation Agency (NIA).",
+      "hi": "राष्ट्रीय अन्वेषण अभिकरण (एनआईए) द्वारा जाँच की गई।"
+    },
+    "trial": {
+      "en": "On 13 December 2016, a special NIA court convicted five operatives (Yasin Bhatkal, Zia-ur-Rehman, Asadullah Akhtar, Tehseen Akhtar, and Aizaz Saeed Shaikh).",
+      "hi": "13 दिसंबर 2016 को विशेष एनआईए अदालत ने पाँच आरोपियों (यासीन भटकल, जिया-उर-रहमान, असदुल्लाह अख्तर, तहसीन अख्तर और एजाज़ सईद शेख) को दोषी ठहराया।"
+    },
+    "verdict": {
+      "en": "All five convicts were sentenced to death in December 2016; the Telangana High Court subsequently confirmed the death penalties.",
+      "hi": "दिसंबर 2016 में पाँचों दोषियों को मृत्युदंड सुनाया गया; तेलंगाना उच्च न्यायालय ने सजा की पुष्टि की।"
+    },
+    "statusAsOf": "2025-04-01"
+  },
+  "heroes": [],
+  "people": [
+    {
+      "name": { "en": "Yasin Bhatkal", "hi": "यासीन भटकल" },
+      "aliases": ["Ahmed Siddibappa Zarar"],
+      "role": { "en": "Co-founder, Indian Mujahideen", "hi": "सह-संस्थापक, इंडियन मुजाहिदीन" },
+      "organisation": { "en": "Indian Mujahideen (IM)", "hi": "इंडियन मुजाहिदीन (IM)" },
+      "status": "Convicted",
+      "outcome": { "en": "Sentenced to death by Special NIA Court (Dec 2016); upheld by High Court.", "hi": "विशेष एनआईए अदालत (दिसंबर 2016) द्वारा मृत्युदंड; उच्च न्यायालय द्वारा बरकरार।" },
+      "sources": ["Special NIA Court Judgment (Dec 2016)"]
+    },
+    {
+      "name": { "en": "Zia-ur-Rehman", "hi": "जिया-उर-रहमान" },
+      "aliases": ["Waqas"],
+      "role": { "en": "Convicted operative", "hi": "दोषी सिद्ध सदस्य" },
+      "organisation": { "en": "Indian Mujahideen (IM)", "hi": "इंडियन मुजाहिदीन (IM)" },
+      "status": "Convicted",
+      "outcome": { "en": "Sentenced to death by Special NIA Court (Dec 2016).", "hi": "विशेष एनआईए अदालत (दिसंबर 2016) द्वारा मृत्युदंड।" },
+      "sources": ["Special NIA Court Judgment (Dec 2016)"]
+    },
+    {
+      "name": { "en": "Asadullah Akhtar", "hi": "असदुल्लाह अख्तर" },
+      "aliases": ["Haddi"],
+      "role": { "en": "Convicted operative", "hi": "दोषी सिद्ध सदस्य" },
+      "organisation": { "en": "Indian Mujahideen (IM)", "hi": "इंडियन मुजाहिदीन (IM)" },
+      "status": "Convicted",
+      "outcome": { "en": "Sentenced to death by Special NIA Court (Dec 2016).", "hi": "विशेष एनआईए अदालत (दिसंबर 2016) द्वारा मृत्युदंड।" },
+      "sources": ["Special NIA Court Judgment (Dec 2016)"]
+    },
+    {
+      "name": { "en": "Tehseen Akhtar", "hi": "तहसीन अख्तर" },
+      "aliases": ["Monu"],
+      "role": { "en": "Convicted operative", "hi": "दोषी सिद्ध सदस्य" },
+      "organisation": { "en": "Indian Mujahideen (IM)", "hi": "इंडियन मुजाहिदीन (IM)" },
+      "status": "Convicted",
+      "outcome": { "en": "Sentenced to death by Special NIA Court (Dec 2016).", "hi": "विशेष एनआईए अदालत (दिसंबर 2016) द्वारा मृत्युदंड।" },
+      "sources": ["Special NIA Court Judgment (Dec 2016)"]
+    },
+    {
+      "name": { "en": "Riyaz Bhatkal", "hi": "रियाज़ भटकल" },
+      "aliases": [],
+      "role": { "en": "Named co-founder and absconding accused", "hi": "नामित सह-संस्थापक एवं फरार आरोपी" },
+      "organisation": { "en": "Indian Mujahideen (IM)", "hi": "इंडियन मुजाहिदीन (IM)" },
+      "status": "Absconding/Wanted",
+      "sources": ["NIA Chargesheet"]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/2013-hyderabad-dilsukhnagar/hyderabad-dilsukhnagar.jpg",
+      "alt": { "en": "Dilsukhnagar area in Hyderabad", "hi": "हैदराबाद का दिलसुखनगर क्षेत्र" },
+      "caption": {
+        "en": "Dilsukhnagar, Hyderabad — site of the 21 February 2013 twin blasts.",
+        "hi": "दिलसुखनगर, हैदराबाद — 21 फरवरी 2013 के दोहरे विस्फोट का स्थान।"
+      },
+      "credit": "Srikarkashyap",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dilsukhnagar.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2013 Hyderabad blasts — NIA Trial and Verdict",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2013_Hyderabad_blasts",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Dilsukhnagar Twin Blasts Case — Casualties & NIA Verdict",
+      "publisher": "News On Air (Government of India)",
+      "url": "https://www.newsonair.gov.in/",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "lastVerified": "2026-12-08",
+  "verified": true
+}

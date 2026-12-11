@@ -1,0 +1,240 @@
+{
+  "id": "2025-pahalgam",
+  "slug": "2025-pahalgam",
+  "title": {
+    "en": "2025 Pahalgam Baisaran Valley Attack",
+    "hi": "2025 पहलगाम बैसरन घाटी हमला"
+  },
+  "date": "2025-04-22",
+  "location": {
+    "exactLocation": {
+      "en": "Baisaran Valley meadows, near Pahalgam",
+      "hi": "बैसरन घाटी चरागाह, पहलगाम के पास"
+    },
+    "city": {
+      "en": "Pahalgam",
+      "hi": "पहलगाम"
+    },
+    "state": {
+      "en": "Jammu and Kashmir",
+      "hi": "जम्मू और कश्मीर"
+    },
+    "lat": 34.0161,
+    "lng": 75.315
+  },
+  "type": "Armed Assault",
+  "summary": {
+    "en": "Armed militants targeted tourists and civilians in the Baisaran Valley near Pahalgam on 22 April 2025, killing 26 people (25 tourists and 1 local civilian) and injuring around 20.",
+    "hi": "22 अप्रैल 2025 को पहलगाम के पास बैसरन घाटी में हथियारबंद आतंकवादियों ने पर्यटकों और नागरिकों पर हमला किया, जिसमें 26 लोगों (25 पर्यटक और 1 स्थानीय नागरिक) की मृत्यु हुई और लगभग 20 घायल हुए।"
+  },
+  "timeline": [
+    {
+      "time": "22 Apr 2025",
+      "title": {
+        "en": "Targeted shooting at Baisaran meadow",
+        "hi": "बैसरन मैदान में लक्षित गोलीबारी"
+      },
+      "description": {
+        "en": "Armed attackers opened fire on visitors at the Baisaran meadow; a local pony-ride operator also died attempting to intervene.",
+        "hi": "हथियारबंद हमलावरों ने बैसरन मैदान में पर्यटकों पर गोलीबारी की; बीच-बचाव करने वाले एक स्थानीय टट्टू चालक की भी मृत्यु हुई।"
+      }
+    }
+  ],
+  "casualties": {
+    "civilians": {
+      "exact": 26,
+      "note": {
+        "en": "25 tourists (including 1 Nepalese national) and 1 local civilian.",
+        "hi": "25 पर्यटक (1 नेपाली नागरिक सहित) और 1 स्थानीय नागरिक।"
+      }
+    },
+    "injured": {
+      "exact": 20
+    }
+  },
+  "responsibility": {
+    "name": {
+      "en": "The Resistance Front (TRF) / Lashkar-e-Taiba (LeT)",
+      "hi": "द रेजिस्टेंस फ्रंट (TRF) / लश्कर-ए-तैयबा (LeT)"
+    },
+    "status": "Alleged",
+    "details": {
+      "en": "NIA investigation (Case RC-02/2025/NIA/JMU) identified three Pakistani LeT/TRF operatives (subsequently killed in Operation Mahadev in July 2025) and filed chargesheets naming cross-border handlers.",
+      "hi": "एनआईए जाँच ने तीन पाकिस्तानी लश्कर/टीआरएफ आतंकवादियों की पहचान की (जो जुलाई 2025 में ऑपरेशन महादेव में मारे गए) और सीमा-पार हैंडलरों के विरुद्ध आरोपपत्र दाखिल किया।"
+    }
+  },
+  "legal": {
+    "investigation": {
+      "en": "Investigated by the NIA (RC-02/2025/NIA/JMU); local harborers were arrested and non-bailable warrants were issued by a special NIA court in Jammu against cross-border handlers.",
+      "hi": "एनआईए द्वारा जाँच (RC-02/2025/NIA/JMU); स्थानीय मददगार गिरफ्तार किए गए और विशेष अदालत ने सीमा-पार साजिशकर्ताओं के विरुद्ध गैर-जमानती वारंट जारी किए।"
+    },
+    "verdict": {
+      "en": "Judicial proceedings ongoing; no final trial verdict yet.",
+      "hi": "न्यायिक कार्यवाही जारी है; अभी अंतिम निर्णय नहीं हुआ है।"
+    },
+    "statusAsOf": "2025-12-01"
+  },
+  "heroes": [],
+  "images": [
+    {
+      "src": "/images/2025-pahalgam/pahalgam-baisaran-path.jpg",
+      "alt": {
+        "en": "Path between Pahalgam and Baisaran meadow",
+        "hi": "पहलगाम और बैसरन चरागाह के बीच का मार्ग"
+      },
+      "caption": {
+        "en": "View along the path between Pahalgam and Baisaran meadow in Jammu and Kashmir.",
+        "hi": "जम्मू और कश्मीर में पहलगाम और बैसरन चरागाह के बीच का दृश्य।"
+      },
+      "credit": "Slyronit",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Trek_through_Kashmir_Valley,_Pahalgam_2.jpg"
+    },
+    {
+      "src": "/images/2025-pahalgam/pahalgam-valley.jpg",
+      "alt": {
+        "en": "Pahalgam Valley in Jammu and Kashmir",
+        "hi": "जम्मू और कश्मीर में पहलगाम घाटी"
+      },
+      "caption": {
+        "en": "Pahalgam Valley, Anantnag district, Jammu and Kashmir.",
+        "hi": "पहलगाम घाटी, अनंतनाग जिला, जम्मू और कश्मीर।"
+      },
+      "credit": "KennyOMG",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pahalgam_Valley.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIA Investigation & Chargesheet Updates on Pahalgam Attack (2025)",
+      "publisher": "News On Air / DD News (Government of India)",
+      "url": "https://www.newsonair.gov.in/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Ministry of Home Affairs / PIB Updates on Operation Mahadev & Pahalgam Probe",
+      "publisher": "Press Information Bureau, Government of India",
+      "url": "https://www.pib.gov.in/",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "lastVerified": "2026-12-08",
+  "verified": true,
+  "people": [
+    {
+      "name": {
+        "en": "Faisal Jatt",
+        "hi": "फैसल जट्ट"
+      },
+      "aliases": [
+        "Suleman Shah",
+        "Abu Hudun"
+      ],
+      "role": {
+        "en": "Identified attacker (killed in Operation Mahadev, Jul 2025)",
+        "hi": "पहचाना गया हमलावर (जुलाई 2025 में ऑपरेशन महादेव में मारा गया)"
+      },
+      "organisation": {
+        "en": "Lashkar-e-Taiba / The Resistance Front",
+        "hi": "लश्कर-ए-तैयबा / द रेजिस्टेंस फ्रंट"
+      },
+      "status": "Killed during attack",
+      "sources": [
+        "NIA Case RC-02/2025/NIA/JMU",
+        "PIB / News On Air"
+      ]
+    },
+    {
+      "name": {
+        "en": "Habeeb Tahir",
+        "hi": "हबीब ताहिर"
+      },
+      "aliases": [
+        "Jibran"
+      ],
+      "role": {
+        "en": "Identified attacker (killed in Operation Mahadev, Jul 2025)",
+        "hi": "पहचाना गया हमलावर (जुलाई 2025 में ऑपरेशन महादेव में मारा गया)"
+      },
+      "organisation": {
+        "en": "Lashkar-e-Taiba / The Resistance Front",
+        "hi": "लश्कर-ए-तैयबा / द रेजिस्टेंस फ्रंट"
+      },
+      "status": "Killed during attack",
+      "sources": [
+        "NIA Case RC-02/2025/NIA/JMU",
+        "PIB / News On Air"
+      ]
+    },
+    {
+      "name": {
+        "en": "Hamza Afghani",
+        "hi": "हमज़ा अफगानी"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Identified attacker (killed in Operation Mahadev, Jul 2025)",
+        "hi": "पहचाना गया हमलावर (जुलाई 2025 में ऑपरेशन महादेव में मारा गया)"
+      },
+      "organisation": {
+        "en": "Lashkar-e-Taiba / The Resistance Front",
+        "hi": "लश्कर-ए-तैयबा / द रेजिस्टेंस फ्रंट"
+      },
+      "status": "Killed during attack",
+      "sources": [
+        "NIA Case RC-02/2025/NIA/JMU",
+        "PIB / News On Air"
+      ]
+    },
+    {
+      "name": {
+        "en": "Parvaiz Ahmad Jothar",
+        "hi": "परवेज अहमद जोथर"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Arrested for harbouring and logistics",
+        "hi": "आश्रय और रसद प्रदान करने के आरोप में गिरफ्तार"
+      },
+      "status": "Accused/Under trial",
+      "sources": [
+        "NIA Case RC-02/2025/NIA/JMU"
+      ]
+    },
+    {
+      "name": {
+        "en": "Bashir Ahmad Jothar",
+        "hi": "बशीर अहमद जोथर"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Arrested for harbouring and logistics",
+        "hi": "आश्रय और रसद प्रदान करने के आरोप में गिरफ्तार"
+      },
+      "status": "Accused/Under trial",
+      "sources": [
+        "NIA Case RC-02/2025/NIA/JMU"
+      ]
+    },
+    {
+      "name": {
+        "en": "Hafiz Saeed",
+        "hi": "हाफिज सईद"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Named in NIA supplementary chargesheet; NBW issued",
+        "hi": "एनआईए पूरक आरोपपत्र में नामित; गैर-जमानती वारंट जारी"
+      },
+      "organisation": {
+        "en": "Lashkar-e-Taiba (LeT)",
+        "hi": "लश्कर-ए-तैयबा (LeT)"
+      },
+      "status": "Absconding/Wanted",
+      "sources": [
+        "NIA Supplementary Chargesheet (2025)"
+      ]
+    }
+  ]
+}

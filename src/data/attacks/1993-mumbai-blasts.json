@@ -1,0 +1,220 @@
+{
+  "id": "1993-mumbai-blasts",
+  "slug": "1993-mumbai-blasts",
+  "title": {
+    "en": "1993 Bombay Serial Bombings",
+    "hi": "1993 मुंबई सिलसिलेवार बम धमाके"
+  },
+  "date": "1993-03-12",
+  "time": "13:30 IST",
+  "location": {
+    "exactLocation": {
+      "en": "12 locations across Bombay including Bombay Stock Exchange, Air India Building, Zaveri Bazaar, and Plaza Cinema",
+      "hi": "बॉम्बे स्टॉक एक्सचेंज, एयर इंडिया बिल्डिंग, झवेरी बाजार और प्लाजा सिनेमा सहित 12 स्थान"
+    },
+    "city": {
+      "en": "Mumbai (Bombay)",
+      "hi": "मुंबई (बॉम्बे)"
+    },
+    "state": {
+      "en": "Maharashtra",
+      "hi": "महाराष्ट्र"
+    },
+    "lat": 18.9296,
+    "lng": 72.8337
+  },
+  "type": "Bombing",
+  "summary": {
+    "en": "Twelve coordinated bomb explosions rocked Bombay on 12 March 1993 across commercial, financial, and public landmarks, killing 257 people.",
+    "hi": "12 मार्च 1993 को मुंबई के प्रमुख व्यापारिक, वित्तीय और सार्वजनिक स्थलों पर 12 समन्वित बम विस्फोट हुए, जिनमें 257 लोगों की मृत्यु हुई।"
+  },
+  "background": {
+    "en": "Following communal violence in late 1992 and early 1993, a cross-border conspiracy orchestrated by Dawood Ibrahim and Tiger Memon smuggled explosives and arms into Maharashtra to strike major economic and public targets.",
+    "hi": "1992 के अंत और 1993 की शुरुआत में हुई सांप्रदायिक हिंसा के बाद दाऊद इब्राहिम और टाइगर मेमन द्वारा रचे गए सीमा-पार षड्यंत्र के तहत आर्थिक और सार्वजनिक स्थलों को निशाना बनाया गया।"
+  },
+  "timeline": [
+    {
+      "time": "12 Mar, 13:30–15:40 IST",
+      "title": {
+        "en": "Twelve coordinated explosions across Bombay",
+        "hi": "मुंबई भर में बारह समन्वित विस्फोट"
+      },
+      "description": {
+        "en": "Blasts occurred sequentially at the Bombay Stock Exchange, Katha Bazaar, Lucky Petrol Pump, Zaveri Bazaar, Air India Building, and hotels near the airport.",
+        "hi": "बॉम्बे स्टॉक एक्सचेंज, कथा बाजार, लकी पेट्रोल पंप, झवेरी बाजार, एयर इंडिया बिल्डिंग और हवाई अड्डे के पास होटलों में क्रमवार विस्फोट हुए।"
+      }
+    }
+  ],
+  "casualties": {
+    "totalVictimsKilled": {
+      "exact": 257
+    },
+    "injured": {
+      "min": 700,
+      "max": 1400,
+      "note": {
+        "en": "Sources report between 700 and 1,400 people injured.",
+        "hi": "विभिन्न स्रोतों के अनुसार 700 से 1,400 लोग घायल हुए।"
+      }
+    }
+  },
+  "responsibility": {
+    "name": {
+      "en": "D-Company / Memon Syndicate",
+      "hi": "डी-कंपनी / मेमन सिंडिकेट"
+    },
+    "status": "Court-proven",
+    "details": {
+      "en": "Special TADA Court and the Supreme Court of India established the conspiracy led by absconding masterminds Dawood Ibrahim and Tiger Memon, and convicted Yakub Memon and others.",
+      "hi": "विशेष टाडा अदालत और सर्वोच्च न्यायालय ने दाऊद इब्राहिम व टाइगर मेमन के नेतृत्व में षड्यंत्र की पुष्टि की तथा याकूब मेमन व अन्य को दोषी ठहराया।"
+    }
+  },
+  "legal": {
+    "investigation": {
+      "en": "Investigated by Mumbai Police and the Central Bureau of Investigation (CBI).",
+      "hi": "मुंबई पुलिस और केंद्रीय अन्वेषण ब्यूरो (सीबीआई) द्वारा जाँच की गई।"
+    },
+    "trial": {
+      "en": "Special TADA court tried 123 accused; 100 were convicted in 2006–2007 and 23 were acquitted.",
+      "hi": "विशेष टाडा अदालत ने 123 आरोपियों पर मुकदमा चलाया; 2006–2007 में 100 दोषी ठहराए गए और 23 बरी हुए।"
+    },
+    "verdict": {
+      "en": "On 21 March 2013, the Supreme Court upheld Yakub Memon's death sentence and commuted the death sentences of 10 other convicts to life imprisonment.",
+      "hi": "21 मार्च 2013 को सर्वोच्च न्यायालय ने याकूब मेमन की मृत्युदंड की सजा बरकरार रखी और 10 अन्य दोषियों की फांसी को आजीवन कारावास में बदला।"
+    },
+    "appeals": {
+      "en": "Yakub Memon's mercy and curative petitions were rejected; he was executed on 30 July 2015 at Nagpur Central Jail. Key accused Dawood Ibrahim and Tiger Memon remain absconding.",
+      "hi": "याकूब मेमन की दया और उपचारात्मक याचिकाएँ खारिज हुईं; 30 जुलाई 2015 को नागपुर सेंट्रल जेल में उसे फांसी दी गई। मुख्य आरोपी दाऊद इब्राहिम और टाइगर मेमन फरार हैं।"
+    },
+    "statusAsOf": "2015-07-30"
+  },
+  "heroes": [],
+  "aftermath": {
+    "en": "Prompted heightened security at financial institutions, airports, and coastal entry points, and led to decades of anti-terror jurisprudence under TADA.",
+    "hi": "वित्तीय संस्थानों, हवाई अड्डों और तटीय प्रवेश बिंदुओं पर सुरक्षा कड़ी की गई तथा टाडा के तहत दीर्घकालिक न्यायिक प्रक्रिया चली।"
+  },
+  "images": [
+    {
+      "src": "/images/1993-mumbai-blasts/bse-building.jpg",
+      "alt": {
+        "en": "Bombay Stock Exchange building in Mumbai",
+        "hi": "मुंबई में बॉम्बे स्टॉक एक्सचेंज भवन"
+      },
+      "caption": {
+        "en": "The Bombay Stock Exchange (Phiroze Jeejeebhoy Towers), targeted in the first blast on 12 March 1993.",
+        "hi": "बॉम्बे स्टॉक एक्सचेंज (फिरोज जीजीभॉय टावर्स), जिसे 12 मार्च 1993 के पहले धमाके में निशाना बनाया गया।"
+      },
+      "credit": "Niyantha Shekhar",
+      "licence": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "1993 Bombay bombings — Timeline, Casualties and TADA Trial",
+      "publisher": "Wikipedia (citing Supreme Court & CBI records)",
+      "url": "https://en.wikipedia.org/wiki/1993_Bombay_bombings",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Yakub Abdul Razak Memon v. State of Maharashtra (Supreme Court Judgment, 2013)",
+      "publisher": "Supreme Court of India",
+      "url": "https://www.sci.gov.in/",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "lastVerified": "2026-12-08",
+  "verified": true,
+  "people": [
+    {
+      "name": {
+        "en": "Yakub Abdul Razak Memon",
+        "hi": "याकूब अब्दुल रज्जाक मेमन"
+      },
+      "aliases": [
+        "Yakub Memon"
+      ],
+      "role": {
+        "en": "Co-conspirator and financial coordinator",
+        "hi": "सह-षड्यंत्रकारी एवं वित्तीय समन्वयक"
+      },
+      "organisation": {
+        "en": "D-Company / Memon Syndicate",
+        "hi": "डी-कंपनी / मेमन सिंडिकेट"
+      },
+      "status": "Convicted",
+      "outcome": {
+        "en": "Death sentence upheld by the Supreme Court (21 Mar 2013); executed at Nagpur Central Jail on 30 Jul 2015.",
+        "hi": "सर्वोच्च न्यायालय (21 मार्च 2013) द्वारा मृत्युदंड बरकरार; 30 जुलाई 2015 को नागपुर सेंट्रल जेल में फांसी।"
+      },
+      "sources": [
+        "Supreme Court Judgment (21 Mar 2013)"
+      ],
+      "photo": {
+        "src": "/images/people/yakub-memon.jpg",
+        "credit": "User-supplied archival portrait",
+        "licence": "Archive Record"
+      }
+    },
+    {
+      "name": {
+        "en": "Dawood Ibrahim",
+        "hi": "दाऊद इब्राहिम"
+      },
+      "aliases": [
+        "Dawood Ibrahim Kaskar"
+      ],
+      "role": {
+        "en": "Accused mastermind",
+        "hi": "आरोपित मुख्य साजिशकर्ता"
+      },
+      "organisation": {
+        "en": "D-Company",
+        "hi": "डी-कंपनी"
+      },
+      "status": "Absconding/Wanted",
+      "outcome": {
+        "en": "Remains absconding; declared proclaimed offender.",
+        "hi": "फरार; घोषित अपराधी।"
+      },
+      "sources": [
+        "CBI / Special TADA Court Records"
+      ],
+      "photo": {
+        "src": "/images/people/dawood-ibrahim.jpg",
+        "credit": "User-supplied archival portrait",
+        "licence": "Archive Record"
+      }
+    },
+    {
+      "name": {
+        "en": "Mushtaq Memon",
+        "hi": "मुश्ताक मेमन"
+      },
+      "aliases": [
+        "Tiger Memon"
+      ],
+      "role": {
+        "en": "Accused mastermind",
+        "hi": "आरोपित मुख्य साजिशकर्ता"
+      },
+      "organisation": {
+        "en": "Memon Syndicate",
+        "hi": "मेमन सिंडिकेट"
+      },
+      "status": "Absconding/Wanted",
+      "outcome": {
+        "en": "Remains absconding.",
+        "hi": "फरार।"
+      },
+      "sources": [
+        "CBI / Special TADA Court Records"
+      ],
+      "photo": {
+        "src": "/images/people/tiger-memon.png",
+        "credit": "User-supplied archival portrait",
+        "licence": "Archive Record"
+      }
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "id": "2008-mumbai-26-11",
+  "slug": "2008-mumbai-26-11",
+  "title": {
+    "en": "2008 Mumbai Terrorist Attacks (26/11)",
+    "hi": "2008 मुंबई आतंकवादी हमले (26/11)"
+  },
+  "date": "2008-11-26",
+  "endDate": "2008-11-29",
+  "time": "21:20 IST",
+  "location": {
+    "exactLocation": {
+      "en": "Chhatrapati Shivaji Terminus, Taj Mahal Palace Hotel, Oberoi Trident, Leopold Cafe, Nariman House, and Cama Hospital",
+      "hi": "छत्रपति शिवाजी टर्मिनस, ताज महल पैलेस होटल, ओबेरॉय ट्राइडेंट, लियोपोल्ड कैफे, नरीमन हाउस और कामा अस्पताल"
+    },
+    "city": {
+      "en": "Mumbai",
+      "hi": "मुंबई"
+    },
+    "state": {
+      "en": "Maharashtra",
+      "hi": "महाराष्ट्र"
+    },
+    "lat": 18.9217,
+    "lng": 72.8332
+  },
+  "type": "Multiple / Coordinated",
+  "summary": {
+    "en": "A series of coordinated armed attacks and hostage sieges across South Mumbai lasting nearly 60 hours, carried out by ten Lashkar-e-Taiba operatives who arrived by sea.",
+    "hi": "दक्षिण मुंबई में लगभग 60 घंटे तक चले समन्वित सशस्त्र हमले और बंधक संकट, जिन्हें समुद्र के रास्ते आए लश्कर-ए-तैयबा के दस आतंकवादियों ने अंजाम दिया।"
+  },
+  "background": {
+    "en": "Ten members of Lashkar-e-Taiba departed Karachi by sea, hijacked an Indian fishing trawler off the Gujarat coast, and landed near Badhwar Park in Colaba on the evening of 26 November 2008. Splitting into teams, they targeted crowded transport hubs, hotels, a restaurant, a hospital, and a Jewish community centre.",
+    "hi": "लश्कर-ए-तैयबा के दस सदस्य कराची से समुद्र के रास्ते रवाना हुए और 26 नवंबर 2008 की शाम को कोलाबा के बधवार पार्क के पास उतरे। अलग-अलग समूहों में बंटकर उन्होंने भीड़भाड़ वाले रेलवे स्टेशन, होटलों, एक रेस्तरां, अस्पताल और यहूदी सामुदायिक केंद्र को निशाना बनाया।"
+  },
+  "timeline": [
+    {
+      "time": "26 Nov, ~21:20 IST",
+      "title": {
+        "en": "Landfall at Colaba and initial shootings",
+        "hi": "कोलाबा में आगमन और शुरुआती गोलीबारी"
+      },
+      "description": {
+        "en": "Attackers split into teams after landing at Badhwar Park; Leopold Cafe and Chhatrapati Shivaji Terminus (CST) are among the first sites attacked.",
+        "hi": "बधवार पार्क में उतरने के बाद हमलावर अलग-अलग दलों में बंट गए; लियोपोल्ड कैफे और छत्रपति शिवाजी टर्मिनस पहले निशाने बने।"
+      }
+    },
+    {
+      "time": "26 Nov, ~22:30 IST",
+      "title": {
+        "en": "Sieges begin at Taj Mahal Palace, Oberoi Trident, and Nariman House",
+        "hi": "ताज महल पैलेस, ओबेरॉय ट्राइडेंट और नरीमन हाउस में घेराबंदी"
+      },
+      "description": {
+        "en": "Teams enter major hotels and Nariman House, taking hostages. Mumbai Police ATS chief Hemant Karkare, Ashok Kamte, and Vijay Salaskar are killed in an ambush near Cama Hospital.",
+        "hi": "हमलावरों ने प्रमुख होटलों और नरीमन हाउस में प्रवेश कर लोगों को बंधक बनाया। कामा अस्पताल के पास मुठभेड़ में एटीएस प्रमुख हेमंत करकरे, अशोक कामटे और विजय सालसकर शहीद हुए।"
+      }
+    },
+    {
+      "time": "27 Nov, Morning",
+      "title": {
+        "en": "NSG and MARCOS begin clearance operations",
+        "hi": "एनएसजी और मार्कोस द्वारा बचाव अभियान प्रारंभ"
+      },
+      "description": {
+        "en": "National Security Guard (NSG) commandos arrive from Delhi and launch Operation Black Tornado alongside Navy MARCOS and Army units.",
+        "hi": "राष्ट्रीय सुरक्षा गार्ड (एनएसजी) के कमांडो दिल्ली से पहुँचे और नौसेना के मार्कोस व सेना के साथ ऑपरेशन ब्लैक टॉरनेडो शुरू किया।"
+      }
+    },
+    {
+      "time": "28 Nov, Afternoon–Evening",
+      "title": {
+        "en": "Oberoi Trident and Nariman House secured",
+        "hi": "ओबेरॉय ट्राइडेंट और नरीमन हाउस सुरक्षित"
+      },
+      "description": {
+        "en": "Security forces clear Oberoi Trident and Nariman House, rescuing dozens of trapped guests and residents.",
+        "hi": "सुरक्षा बलों ने ओबेरॉय ट्राइडेंट और नरीमन हाउस को मुक्त कराया और अनेक बंधकों को सुरक्षित बाहर निकाला।"
+      }
+    },
+    {
+      "time": "29 Nov, ~08:00 IST",
+      "title": {
+        "en": "Taj Mahal Palace Hotel declared clear",
+        "hi": "ताज महल पैलेस होटल पूर्णतः सुरक्षित घोषित"
+      },
+      "description": {
+        "en": "NSG completes clearance of the Taj Mahal Palace Hotel, ending the 60-hour siege.",
+        "hi": "एनएसजी ने ताज महल पैलेस होटल को पूरी तरह सुरक्षित घोषित किया, जिससे 60 घंटे लंबा अभियान समाप्त हुआ।"
+      }
+    }
+  ],
+  "casualties": {
+    "totalVictimsKilled": {
+      "exact": 166,
+      "note": {
+        "en": "166 civilians and security personnel were killed (excluding the 9 attackers killed during counter-operations).",
+        "hi": "166 नागरिक और सुरक्षाकर्मी मारे गए (जवाबी कार्रवाई में मारे गए 9 हमलावरों को छोड़कर)।"
+      }
+    },
+    "attackers": {
+      "exact": 9,
+      "note": {
+        "en": "9 of 10 attackers were killed; 1 (Ajmal Kasab) was captured alive.",
+        "hi": "10 में से 9 हमलावर मारे गए; 1 (अजमल कसाब) जीवित पकड़ा गया।"
+      }
+    },
+    "injured": {
+      "min": 300,
+      "max": 308,
+      "note": {
+        "en": "Over 300 civilians and security personnel sustained injuries.",
+        "hi": "300 से अधिक नागरिक और सुरक्षाकर्मी घायल हुए।"
+      }
+    }
+  },
+  "responsibility": {
+    "name": {
+      "en": "Lashkar-e-Taiba (LeT)",
+      "hi": "लश्कर-ए-तैयबा (LeT)"
+    },
+    "status": "Court-proven",
+    "details": {
+      "en": "The Supreme Court of India upheld that the conspiracy was hatched by Lashkar-e-Taiba leaders across the border to wage war against India.",
+      "hi": "भारत के सर्वोच्च न्यायालय ने पुष्टि की कि भारत के विरुद्ध युद्ध छेड़ने के लिए यह षड्यंत्र सीमा पार लश्कर-ए-तैयबा के नेताओं द्वारा रचा गया था।"
+    }
+  },
+  "legal": {
+    "investigation": {
+      "en": "Investigated by the Mumbai Police Crime Branch and subsequently linked to broader NIA and international probes.",
+      "hi": "मुंबई पुलिस क्राइम ब्रांच द्वारा जाँच की गई और बाद में व्यापक एनआईए व अंतरराष्ट्रीय जाँच से जोड़ा गया।"
+    },
+    "trial": {
+      "en": "Special Arthur Road Jail court convicted Ajmal Kasab on 6 May 2010 on charges including murder and waging war against India.",
+      "hi": "आर्थर रोड जेल की विशेष अदालत ने 6 मई 2010 को अजमल कसाब को हत्या और भारत के विरुद्ध युद्ध छेड़ने सहित विभिन्न धाराओं में दोषी ठहराया।"
+    },
+    "verdict": {
+      "en": "Death sentence awarded by the Special Court (2010), confirmed by the Bombay High Court (21 Feb 2011), and upheld by the Supreme Court of India (29 Aug 2012).",
+      "hi": "विशेष अदालत (2010) द्वारा मृत्युदंड, बॉम्बे उच्च न्यायालय (21 फरवरी 2011) द्वारा पुष्टि, और सर्वोच्च न्यायालय (29 अगस्त 2012) द्वारा बरकरार रखा गया।"
+    },
+    "appeals": {
+      "en": "Mercy petition rejected by the President of India on 5 November 2012; Ajmal Kasab was executed at Yerwada Central Jail, Pune on 21 November 2012.",
+      "hi": "भारत के राष्ट्रपति द्वारा 5 नवंबर 2012 को दया याचिका खारिज की गई; 21 नवंबर 2012 को पुणे की यरवदा सेंट्रल जेल में अजमल कसाब को फांसी दी गई।"
+    },
+    "statusAsOf": "2012-11-21"
+  },
+  "heroes": [
+    {
+      "name": {
+        "en": "Hemant Karkare",
+        "hi": "हेमंत करकरे"
+      },
+      "role": {
+        "en": "IPS Officer, ATS Chief",
+        "hi": "आईपीएस अधिकारी, एटीएस प्रमुख"
+      },
+      "honour": {
+        "en": "Ashok Chakra (Posthumous)",
+        "hi": "अशोक चक्र (मरणोपरांत)"
+      },
+      "photo": {
+        "src": "/images/heroes/hemant-karkare.jpg",
+        "credit": "User-supplied archival portrait",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Major Sandeep Unnikrishnan",
+        "hi": "मेजर संदीप उन्नीकृष्णन"
+      },
+      "role": {
+        "en": "NSG Commando, 51 Special Action Group",
+        "hi": "एनएसजी कमांडो, 51 स्पेशल एक्शन ग्रुप"
+      },
+      "honour": {
+        "en": "Ashok Chakra (Posthumous)",
+        "hi": "अशोक चक्र (मरणोपरांत)"
+      },
+      "photo": {
+        "src": "/images/heroes/sandeep-unnikrishnan.webp",
+        "credit": "User-supplied archival portrait",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Tukaram Omble",
+        "hi": "तुकाराम ओंबले"
+      },
+      "role": {
+        "en": "Assistant Sub-Inspector, Mumbai Police",
+        "hi": "सहायक उप-निरीक्षक, मुंबई पुलिस"
+      },
+      "honour": {
+        "en": "Ashok Chakra (Posthumous)",
+        "hi": "अशोक चक्र (मरणोपरांत)"
+      },
+      "photo": {
+        "src": "/images/heroes/tukaram-omble.jpg",
+        "credit": "User-supplied archival portrait",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Ashok Kamte",
+        "hi": "अशोक कामटे"
+      },
+      "role": {
+        "en": "Additional Commissioner of Police",
+        "hi": "अतिरिक्त पुलिस आयुक्त"
+      },
+      "honour": {
+        "en": "Ashok Chakra (Posthumous)",
+        "hi": "अशोक चक्र (मरणोपरांत)"
+      },
+      "photo": {
+        "src": "/images/heroes/ashok-kamte.png",
+        "credit": "User-supplied archival portrait",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Vijay Salaskar",
+        "hi": "विजय सालसकर"
+      },
+      "role": {
+        "en": "Senior Police Inspector",
+        "hi": "वरिष्ठ पुलिस निरीक्षक"
+      },
+      "honour": {
+        "en": "Ashok Chakra (Posthumous)",
+        "hi": "अशोक चक्र (मरणोपरांत)"
+      },
+      "photo": {
+        "src": "/images/heroes/vijay-salaskar.png",
+        "credit": "User-supplied archival portrait",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Havaldar Gajendra Singh Bisht",
+        "hi": "हवलदार गजेंद्र सिंह बिष्ट"
+      },
+      "role": {
+        "en": "NSG Commando",
+        "hi": "एनएसजी कमांडो"
+      },
+      "honour": {
+        "en": "Ashok Chakra (Posthumous)",
+        "hi": "अशोक चक्र (मरणोपरांत)"
+      },
+      "photo": {
+        "src": "/images/heroes/gajendra-singh-bisht.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    }
+  ],
+  "aftermath": {
+    "en": "Led to the enactment of the National Investigation Agency (NIA) Act, 2008, establishment of the NIA as a federal counter-terrorism agency, amendments to the Unlawful Activities (Prevention) Act (UAPA), creation of regional NSG hubs, and major coastal security reforms.",
+    "hi": "इसके परिणामस्वरूप राष्ट्रीय अन्वेषण अभिकरण (एनआईए) अधिनियम 2008 लागू हुआ, एनआईए की स्थापना की गई, यूएपीए में संशोधन हुए, क्षेत्रीय एनएसजी केंद्र स्थापित किए गए और तटीय सुरक्षा तंत्र को सुदृढ़ किया गया।"
+  },
+  "images": [
+    {
+      "src": "/images/2008-mumbai-26-11/taj-mahal-palace.jpg",
+      "alt": {
+        "en": "The Taj Mahal Palace Hotel in Mumbai",
+        "hi": "मुंबई में ताज महल पैलेस होटल"
+      },
+      "caption": {
+        "en": "The Taj Mahal Palace Hotel in Colaba, Mumbai, one of the primary sites of the 26–29 November 2008 siege.",
+        "hi": "कोलाबा, मुंबई स्थित ताज महल पैलेस होटल, जो 26–29 नवंबर 2008 की घेराबंदी के प्रमुख स्थलों में से एक था।"
+      },
+      "credit": "Joe Ravi",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Palace_Hotel.jpg"
+    },
+    {
+      "src": "/images/2008-mumbai-26-11/taj-gateway-panoramic.jpg",
+      "alt": {
+        "en": "Panoramic view of Taj Mahal Palace Hotel and Gateway of India",
+        "hi": "ताज महल पैलेस होटल और गेटवे ऑफ इंडिया का विहंगम दृश्य"
+      },
+      "caption": {
+        "en": "Taj Mahal Palace Hotel and the Gateway of India waterfront in South Mumbai.",
+        "hi": "दक्षिण मुंबई में ताज महल पैलेस होटल और गेटवे ऑफ इंडिया।"
+      },
+      "credit": "iMahesh",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Taj_Palace_Hotel_and_Taj_Tower_with_the_iconic_Gateway_of_India_in_the_background.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mohammed Ajmal Mohammad Amir Kasab @ Abu Mujahid v. State of Maharashtra (Supreme Court Judgment, 29 August 2012)",
+      "publisher": "Supreme Court of India",
+      "url": "https://www.sci.gov.in/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Ministry of Home Affairs — Annual Report & Coastal/Counter-Terrorism Measures",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "url": "https://www.mha.gov.in/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "2008 Mumbai attacks — Historical Overview and Casualty Summary",
+      "publisher": "Wikipedia (citing official inquiry and court records)",
+      "url": "https://en.wikipedia.org/wiki/2008_Mumbai_attacks",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "lastVerified": "2026-12-08",
+  "verified": true,
+  "people": [
+    {
+      "name": {
+        "en": "Mohammed Ajmal Amir Kasab",
+        "hi": "मोहम्मद अजमल अमीर कसाब"
+      },
+      "aliases": [
+        "Ajmal Kasab",
+        "Abu Mujahid"
+      ],
+      "role": {
+        "en": "Gunman captured alive at Girgaum Chowpatty",
+        "hi": "गिरगाँव चौपाटी पर जीवित पकड़ा गया हमलावर"
+      },
+      "organisation": {
+        "en": "Lashkar-e-Taiba (LeT)",
+        "hi": "लश्कर-ए-तैयबा (LeT)"
+      },
+      "status": "Convicted",
+      "outcome": {
+        "en": "Death sentence upheld by the Supreme Court of India (29 Aug 2012); executed at Yerwada Central Jail, Pune on 21 Nov 2012.",
+        "hi": "सर्वोच्च न्यायालय (29 अगस्त 2012) द्वारा मृत्युदंड बरकरार; 21 नवंबर 2012 को यरवदा सेंट्रल जेल, पुणे में फांसी।"
+      },
+      "sources": [
+        "Supreme Court of India Judgment (29 Aug 2012)"
+      ],
+      "photo": {
+        "src": "/images/people/ajmal-kasab.jpg",
+        "credit": "User-supplied archival portrait",
+        "licence": "Archive Record"
+      }
+    }
+  ]
+}

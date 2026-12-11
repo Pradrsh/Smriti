@@ -1,0 +1,579 @@
+{
+  "id": "2019-pulwama",
+  "slug": "2019-pulwama",
+  "title": {
+    "en": "2019 Pulwama CRPF Convoy Attack",
+    "hi": "2019 पुलवामा सीआरपीएफ काफिला हमला"
+  },
+  "date": "2019-02-14",
+  "time": "15:15 IST",
+  "location": {
+    "exactLocation": {
+      "en": "Lethpora, Srinagar–Jammu National Highway (NH 44)",
+      "hi": "लेथपोरा, श्रीनगर–जम्मू राष्ट्रीय राजमार्ग (NH 44)"
+    },
+    "city": {
+      "en": "Pulwama",
+      "hi": "पुलवामा"
+    },
+    "state": {
+      "en": "Jammu and Kashmir",
+      "hi": "जम्मू और कश्मीर"
+    },
+    "lat": 33.9631,
+    "lng": 74.9547
+  },
+  "type": "Bombing",
+  "summary": {
+    "en": "A vehicle-borne suicide bombing targeted a Central Reserve Police Force (CRPF) convoy at Lethpora in Pulwama, killing 40 CRPF personnel.",
+    "hi": "पुलवामा के लेथपोरा में केंद्रीय रिजर्व पुलिस बल (सीआरपीएफ) के काफिले पर आत्मघाती वाहन बम हमले में 40 सीआरपीएफ जवान शहीद हो गए।"
+  },
+  "timeline": [
+    {
+      "time": "14 Feb, ~15:15 IST",
+      "title": {
+        "en": "Convoy bus struck at Lethpora",
+        "hi": "लेथपोरा में काफिले की बस पर हमला"
+      },
+      "description": {
+        "en": "An explosives-laden car rammed into a bus in a 78-vehicle CRPF convoy travelling from Jammu to Srinagar, killing 40 personnel.",
+        "hi": "जम्मू से श्रीनगर जा रहे 78 वाहनों के सीआरपीएफ काफिले की एक बस से विस्फोटकों से भरी कार टकराई, जिसमें 40 जवान शहीद हुए।"
+      }
+    }
+  ],
+  "casualties": {
+    "securityPersonnel": {
+      "exact": 40
+    },
+    "attackers": {
+      "exact": 1
+    },
+    "injured": {
+      "min": 5,
+      "max": 35
+    }
+  },
+  "responsibility": {
+    "name": {
+      "en": "Jaish-e-Mohammed (JeM)",
+      "hi": "जैश-ए-मोहम्मद (JeM)"
+    },
+    "status": "Claimed",
+    "details": {
+      "en": "Jaish-e-Mohammed claimed responsibility shortly after the attack; the NIA chargesheet named 19 accused including JeM leadership.",
+      "hi": "जैश-ए-मोहम्मद ने हमले की जिम्मेदारी ली; एनआईए के आरोपपत्र में जैश नेतृत्व सहित 19 लोगों को आरोपी बनाया गया।"
+    }
+  },
+  "legal": {
+    "investigation": {
+      "en": "In August 2020, the NIA filed a 13,800-page chargesheet before a special NIA court in Jammu naming 19 accused, including Masood Azhar and local facilitators.",
+      "hi": "अगस्त 2020 में एनआईए ने जम्मू की विशेष अदालत में मसूद अजहर सहित 19 आरोपियों के विरुद्ध 13,800 पृष्ठों का आरोपपत्र दाखिल किया।"
+    },
+    "statusAsOf": "2020-08-25"
+  },
+  "heroes": [
+    {
+      "name": {
+        "en": "Ct. Nitin Shivaji Rathod"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Bhagirathi Singh"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Virendra Singh"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "HC Awadhesh Kumar Yadav"
+      },
+      "role": {
+        "en": "Head Constable (RO), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Ratan Kumar Thakur"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Pankaj Kumar Tripathi"
+      },
+      "role": {
+        "en": "Constable / Driver, CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Jeet Ram"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Amit Kumar"
+      },
+      "role": {
+        "en": "Constable, CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Vijay Kumar Maurya"
+      },
+      "role": {
+        "en": "Constable, CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Kulwinder Singh"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "HC Maneswar Basumatari"
+      },
+      "role": {
+        "en": "Head Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "ASI Mohan Lal"
+      },
+      "role": {
+        "en": "Assistant Sub-Inspector (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "HC Naseer Ahmad"
+      },
+      "role": {
+        "en": "Head Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "HC Jaimal Singh"
+      },
+      "role": {
+        "en": "Head Constable / Driver, CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Sukhjinder Singh"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Tilak Raj"
+      },
+      "role": {
+        "en": "Constable, CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Rohitash Lamba"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "HC Vijay Soreng"
+      },
+      "role": {
+        "en": "Head Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Vasantha Kumar V.V."
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Subramanian G."
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Manoj Kumar Behra"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "HC Narayan Lal Gurjar"
+      },
+      "role": {
+        "en": "Head Constable (Crypto), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Mahesh Kumar"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Pradeep Kumar"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "HC Hemraj Meena"
+      },
+      "role": {
+        "en": "Head Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "HC Prasanna Kumar Sahoo"
+      },
+      "role": {
+        "en": "Head Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Ramesh Yadav"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "HC Sanjay Rajput"
+      },
+      "role": {
+        "en": "Head Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Koushal Kumar Rawat"
+      },
+      "role": {
+        "en": "Constable, CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Pradeep Singh"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Guru H."
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "HC Sanjay Kumar Sinha"
+      },
+      "role": {
+        "en": "Head Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "HC Ram Vakeel"
+      },
+      "role": {
+        "en": "Head Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Shyam Babu"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Ajit Kumar Azad"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Maninder Singh Attri"
+      },
+      "role": {
+        "en": "Constable, CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "HC Bablu Santra"
+      },
+      "role": {
+        "en": "Head Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. Ashvini Kumar Kaochi"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. P. Vetrivel"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    },
+    {
+      "name": {
+        "en": "Ct. M. Sivachandran"
+      },
+      "role": {
+        "en": "Constable (GD), CRPF",
+        "hi": "सीआरपीएफ जवान"
+      }
+    }
+  ],
+  "aftermath": {
+    "en": "Prompted the Balakot airstrike on 26 February 2019, suspension of civilian traffic on the Jammu–Srinagar highway during major troop movements, and airlifting of CRPF personnel.",
+    "hi": "इसके बाद 26 फरवरी 2019 को बालाकोट हवाई कार्रवाई हुई, बड़े सैन्य काफिलों के दौरान राजमार्ग सुरक्षा प्रोटोकॉल बदले गए और जवानों के लिए हवाई यात्रा की व्यवस्था की गई।"
+  },
+  "images": [
+    {
+      "src": "/images/2019-pulwama/nh44-jammu-srinagar.jpg",
+      "alt": {
+        "en": "Srinagar–Jammu National Highway (NH 44)",
+        "hi": "श्रीनगर–जम्मू राष्ट्रीय राजमार्ग (NH 44)"
+      },
+      "caption": {
+        "en": "A section of the Srinagar–Jammu National Highway (NH 44), along which the CRPF convoy was targeted at Lethpora.",
+        "hi": "श्रीनगर–जम्मू राष्ट्रीय राजमार्ग (NH 44), जहाँ लेथपोरा में सीआरपीएफ काफिले पर हमला हुआ था।"
+      },
+      "credit": "Akaravadra",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Jammu_Srinagar_Highway.jpg"
+    },
+    {
+      "src": "/images/2019-pulwama/crpf-nh44.jpg",
+      "alt": {
+        "en": "CRPF personnel on the Jammu–Srinagar National Highway (NH 44)",
+        "hi": "जम्मू–श्रीनगर राष्ट्रीय राजमार्ग (NH 44) पर सीआरपीएफ के जवान"
+      },
+      "caption": {
+        "en": "CRPF patrol along the Jammu–Srinagar National Highway (NH 44) in Jammu and Kashmir.",
+        "hi": "जम्मू और कश्मीर में जम्मू–श्रीनगर राष्ट्रीय राजमार्ग (NH 44) पर सीआरपीएफ गश्ती दल।"
+      },
+      "credit": "Vinayaraj",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Srinagar_to_Pahalgam_-_vrvvkbjk2k23iph_(142).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2019 Pulwama attack — Incident and Casualties",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2019_Pulwama_attack",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "NIA Chargesheet in Pulwama Attack Case (August 2020)",
+      "publisher": "The Hindu",
+      "url": "https://www.thehindu.com/",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "lastVerified": "2026-12-08",
+  "verified": true,
+  "people": [
+    {
+      "name": {
+        "en": "Adil Ahmad Dar",
+        "hi": "आदिल अहमद डार"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Vehicle-borne suicide attacker",
+        "hi": "आत्मघाती वाहन हमलावर"
+      },
+      "organisation": {
+        "en": "Jaish-e-Mohammed (JeM)",
+        "hi": "जैश-ए-मोहम्मद (JeM)"
+      },
+      "status": "Killed during attack",
+      "sources": [
+        "NIA Chargesheet (Aug 2020)"
+      ],
+      "photo": {
+        "src": "/images/people/adil-ahmad-dar.jpg",
+        "credit": "User-supplied archival portrait",
+        "licence": "Archive Record"
+      }
+    },
+    {
+      "name": {
+        "en": "Mohammad Umar Farooq",
+        "hi": "मोहम्मद उमर फारूक"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Accused coordinator (killed in encounter, Mar 2019)",
+        "hi": "आरोपित समन्वयक (मार्च 2019 की मुठभेड़ में मारा गया)"
+      },
+      "organisation": {
+        "en": "Jaish-e-Mohammed (JeM)",
+        "hi": "जैश-ए-मोहम्मद (JeM)"
+      },
+      "status": "Killed during attack",
+      "sources": [
+        "NIA Chargesheet (Aug 2020)"
+      ]
+    },
+    {
+      "name": {
+        "en": "Masood Azhar",
+        "hi": "मसूद अजहर"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Named mastermind in NIA chargesheet",
+        "hi": "एनआईए आरोपपत्र में नामित मुख्य साजिशकर्ता"
+      },
+      "organisation": {
+        "en": "Jaish-e-Mohammed (JeM)",
+        "hi": "जैश-ए-मोहम्मद (JeM)"
+      },
+      "status": "Absconding/Wanted",
+      "sources": [
+        "NIA Chargesheet (Aug 2020)"
+      ],
+      "photo": {
+        "src": "/images/people/masood-azhar.jpg",
+        "credit": "User-supplied archival portrait",
+        "licence": "Archive Record"
+      }
+    },
+    {
+      "name": {
+        "en": "Shakir Bashir",
+        "hi": "शाकिर बशीर"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Accused local facilitator",
+        "hi": "आरोपित स्थानीय मददगार"
+      },
+      "organisation": {
+        "en": "Jaish-e-Mohammed (JeM)",
+        "hi": "जैश-ए-मोहम्मद (JeM)"
+      },
+      "status": "Accused/Under trial",
+      "sources": [
+        "NIA Chargesheet (Aug 2020)"
+      ],
+      "photo": {
+        "src": "/images/people/shakir-bashir.jpg",
+        "credit": "User-supplied archival portrait",
+        "licence": "Archive Record"
+      }
+    }
+  ]
+}

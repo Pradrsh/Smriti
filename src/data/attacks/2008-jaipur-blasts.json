@@ -1,0 +1,218 @@
+{
+  "id": "2008-jaipur-blasts",
+  "slug": "2008-jaipur-blasts",
+  "title": {
+    "en": "2008 Jaipur Serial Bombings",
+    "hi": "2008 जयपुर सिलसिलेवार बम धमाके"
+  },
+  "date": "2008-05-13",
+  "time": "19:20 IST",
+  "location": {
+    "exactLocation": {
+      "en": "Walled City markets including Johari Bazaar, Badi Chaupar, Tripolia Bazaar, and near Hawa Mahal",
+      "hi": "परकोटा क्षेत्र के बाजार: जौहरी बाजार, बड़ी चौपड़, त्रिपोलिया बाजार और हवा महल के पास"
+    },
+    "city": {
+      "en": "Jaipur",
+      "hi": "जयपुर"
+    },
+    "state": {
+      "en": "Rajasthan",
+      "hi": "राजस्थान"
+    },
+    "lat": 26.9239,
+    "lng": 75.8267
+  },
+  "type": "Bombing",
+  "summary": {
+    "en": "Nine synchronized bicycle-mounted bomb blasts struck eight crowded locations in Jaipur's walled city within 25 minutes, killing 71–80 people.",
+    "hi": "जयपुर के परकोटा क्षेत्र के आठ भीड़भाड़ वाले स्थानों पर 25 मिनट के भीतर नौ साइकिल-बम विस्फोट हुए, जिनमें 71–80 लोगों की मृत्यु हुई।"
+  },
+  "timeline": [
+    {
+      "time": "13 May, 19:20–19:45 IST",
+      "title": {
+        "en": "Synchronized blasts across Jaipur markets",
+        "hi": "जयपुर बाजारों में समन्वित विस्फोट"
+      },
+      "description": {
+        "en": "Eight locations in the historic walled city were hit; a ninth unexploded device was later defused.",
+        "hi": "ऐतिहासिक परकोटा क्षेत्र के आठ स्थानों पर विस्फोट हुए; एक अन्य बम को बाद में निष्क्रिय किया गया।"
+      }
+    }
+  ],
+  "casualties": {
+    "totalVictimsKilled": {
+      "min": 71,
+      "max": 80,
+      "note": {
+        "en": "Official and court records cite 71–72 deaths; some contemporaneous reports cite up to 80.",
+        "hi": "न्यायालयी अभिलेखों में 71–72 मृत्यु और कुछ समकालीन रिपोर्टों में 80 तक मृत्यु दर्ज हैं।"
+      }
+    },
+    "injured": {
+      "min": 185,
+      "max": 216
+    }
+  },
+  "responsibility": {
+    "name": {
+      "en": "Indian Mujahideen (Claimed)",
+      "hi": "इंडियन मुजाहिदीन (दावा किया गया)"
+    },
+    "status": "Claimed",
+    "details": {
+      "en": "Indian Mujahideen claimed responsibility via email; in March 2023, the Rajasthan High Court acquitted all four convicts sentenced to death by the trial court.",
+      "hi": "इंडियन मुजाहिदीन ने ईमेल से जिम्मेदारी ली; मार्च 2023 में राजस्थान उच्च न्यायालय ने निचली अदालत द्वारा दोषी ठहराए गए चारों लोगों को बरी कर दिया।"
+    }
+  },
+  "legal": {
+    "investigation": {
+      "en": "Investigated by the Rajasthan Anti-Terrorism Squad (ATS).",
+      "hi": "राजस्थान आतंकवाद निरोधी दस्ते (एटीएस) द्वारा जाँच की गई।"
+    },
+    "trial": {
+      "en": "In December 2019, a special trial court convicted four accused and sentenced them to death, while acquitting one.",
+      "hi": "दिसंबर 2019 में विशेष अदालत ने चार आरोपियों को मृत्युदंड सुनाया और एक को बरी किया।"
+    },
+    "verdict": {
+      "en": "On 29 March 2023, the Rajasthan High Court acquitted all four death-row convicts, citing a flawed investigation and insufficient evidence.",
+      "hi": "29 मार्च 2023 को राजस्थान उच्च न्यायालय ने जाँच में गंभीर खामियों और साक्ष्य के अभाव का हवाला देते हुए चारों दोषियों को बरी कर दिया।"
+    },
+    "appeals": {
+      "en": "The State of Rajasthan and victims' families filed Special Leave Petitions before the Supreme Court challenging the 2023 acquittal.",
+      "hi": "राजस्थान सरकार और पीड़ित परिवारों ने 2023 की रिहाई के विरुद्ध सर्वोच्च न्यायालय में विशेष अनुमति याचिकाएँ दायर की हैं।"
+    },
+    "statusAsOf": "2023-03-29"
+  },
+  "heroes": [],
+  "images": [
+    {
+      "src": "/images/2008-jaipur-blasts/hawa-mahal-jaipur.jpg",
+      "alt": {
+        "en": "Hawa Mahal in Jaipur's walled city",
+        "hi": "जयपुर के परकोटे में हवा महल"
+      },
+      "caption": {
+        "en": "Hawa Mahal in Jaipur's walled city; the 13 May 2008 blasts struck nearby markets.",
+        "hi": "जयपुर के परकोटे में हवा महल; 13 मई 2008 के धमाके आसपास के बाजारों में हुए थे।"
+      },
+      "credit": "Jakub Hałun",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:20191218,_Hawa_Mahal_(The_Palace_of_Winds)_in_Jaipur,_1128_9119.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2008 Jaipur bombings — Incident & Trial Summary",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2008_Jaipur_bombings",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Rajasthan High Court Acquittal in 2008 Jaipur Blasts Case (March 2023)",
+      "publisher": "The Hindu / Scroll",
+      "url": "https://scroll.in/",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "lastVerified": "2026-12-08",
+  "verified": true,
+  "people": [
+    {
+      "name": {
+        "en": "Mohammed Saif",
+        "hi": "मोहम्मद सैफ"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Tried in special court case",
+        "hi": "विशेष अदालत मामले में मुकदमा"
+      },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "Acquitted by the Rajasthan High Court on 29 March 2023; state and victim appeals pending in the Supreme Court.",
+        "hi": "29 मार्च 2023 को राजस्थान उच्च न्यायालय द्वारा बरी; सर्वोच्च न्यायालय में अपील लंबित।"
+      },
+      "sources": [
+        "Rajasthan High Court Judgment (29 Mar 2023)"
+      ]
+    },
+    {
+      "name": {
+        "en": "Mohammad Sarwar Azmi",
+        "hi": "मोहम्मद सरवर आज़मी"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Tried in special court case",
+        "hi": "विशेष अदालत मामले में मुकदमा"
+      },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "Acquitted by the Rajasthan High Court on 29 March 2023.",
+        "hi": "29 मार्च 2023 को राजस्थान उच्च न्यायालय द्वारा बरी।"
+      },
+      "sources": [
+        "Rajasthan High Court Judgment (29 Mar 2023)"
+      ]
+    },
+    {
+      "name": {
+        "en": "Saifur Rehman Ansari",
+        "hi": "सैफुर रहमान अंसारी"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Tried in special court case",
+        "hi": "विशेष अदालत मामले में मुकदमा"
+      },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "Acquitted by the Rajasthan High Court on 29 March 2023.",
+        "hi": "29 मार्च 2023 को राजस्थान उच्च न्यायालय द्वारा बरी।"
+      },
+      "sources": [
+        "Rajasthan High Court Judgment (29 Mar 2023)"
+      ]
+    },
+    {
+      "name": {
+        "en": "Salman Saif",
+        "hi": "सलमान सैफ"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Tried in special court case",
+        "hi": "विशेष अदालत मामले में मुकदमा"
+      },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "Acquitted by the Rajasthan High Court on 29 March 2023.",
+        "hi": "29 मार्च 2023 को राजस्थान उच्च न्यायालय द्वारा बरी।"
+      },
+      "sources": [
+        "Rajasthan High Court Judgment (29 Mar 2023)"
+      ]
+    },
+    {
+      "name": {
+        "en": "Shahbaz Hussain",
+        "hi": "शाहबाज हुसैन"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Tried in special court case",
+        "hi": "विशेष अदालत मामले में मुकदमा"
+      },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "Acquitted by the trial court in December 2019; acquittal upheld by Rajasthan High Court in March 2023.",
+        "hi": "दिसंबर 2019 में निचली अदालत द्वारा बरी; मार्च 2023 में उच्च न्यायालय द्वारा पुष्टि।"
+      },
+      "sources": [
+        "Rajasthan High Court Judgment (29 Mar 2023)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "2005-delhi-bombings",
+  "slug": "2005-delhi-bombings",
+  "title": {
+    "en": "2005 Delhi Diwali-Eve Bombings",
+    "hi": "2005 दिल्ली दीपावली-पूर्व बम धमाके"
+  },
+  "date": "2005-10-29",
+  "time": "17:38 IST",
+  "location": {
+    "exactLocation": {
+      "en": "Paharganj, Sarojini Nagar Market, and a DTC bus in Govindpuri/Kalkaji",
+      "hi": "पहाड़गंज, सरोजिनी नगर बाजार और गोविंदपुरी/कालकाजी में डीटीसी बस"
+    },
+    "city": { "en": "New Delhi", "hi": "नई दिल्ली" },
+    "state": { "en": "Delhi", "hi": "दिल्ली" },
+    "lat": 28.5772,
+    "lng": 77.1965
+  },
+  "type": "Bombing",
+  "summary": {
+    "en": "Three coordinated bomb blasts struck crowded markets in Paharganj and Sarojini Nagar and a bus in Govindpuri two days before Diwali on 29 October 2005, killing 67 people and injuring over 200.",
+    "hi": "29 अक्टूबर 2005 को दीपावली से दो दिन पहले पहाड़गंज, सरोजिनी नगर बाजार और गोविंदपुरी में एक बस में हुए तीन समन्वित धमाकों में 67 लोगों की मृत्यु हुई और 200 से अधिक घायल हुए।"
+  },
+  "timeline": [
+    {
+      "time": "29 Oct, 17:38–18:05 IST",
+      "title": { "en": "Three blasts across Delhi", "hi": "दिल्ली में तीन स्थानों पर विस्फोट" },
+      "description": {
+        "en": "Explosions occurred at Paharganj market, Sarojini Nagar market, and inside a DTC bus in Govindpuri where the driver and conductor threw a suspicious bag outside, reducing casualties.",
+        "hi": "पहाड़गंज, सरोजिनी नगर बाजार और गोविंदपुरी में डीटीसी बस में विस्फोट हुए; बस चालक व कंडक्टर की सतर्कता से कई यात्रियों की जान बची।"
+      }
+    }
+  ],
+  "casualties": {
+    "totalVictimsKilled": { "exact": 67 },
+    "injured": { "min": 200, "max": 225 }
+  },
+  "responsibility": {
+    "name": { "en": "Lashkar-e-Taiba (Alleged) / Two Acquitted", "hi": "लश्कर-ए-तैयबा (आरोपित) / दो बरी" },
+    "status": "Alleged",
+    "details": {
+      "en": "In February 2017, Patiala House Court acquitted two main accused (Mohammad Rafiq Shah and Mohammad Hussain Fazili) and convicted Tariq Ahmed Dar under UAPA Sections 38 and 39 for terror funding.",
+      "hi": "फरवरी 2017 में पटियाला हाउस कोर्ट ने दो मुख्य आरोपियों को बरी कर दिया और तारिक अहमद डार को यूएपीए की धारा 38 व 39 के तहत दोषी ठहराया।"
+    }
+  },
+  "legal": {
+    "investigation": {
+      "en": "Investigated by Delhi Police Special Cell.",
+      "hi": "दिल्ली पुलिस की स्पेशल सेल द्वारा जाँच की गई।"
+    },
+    "verdict": {
+      "en": "On 16 February 2017, Patiala House Court acquitted Mohammad Rafiq Shah and Mohammad Hussain Fazili due to lack of evidence, and convicted Tariq Ahmed Dar under UAPA Sections 38 & 39 (sentenced to time already served).",
+      "hi": "16 फरवरी 2017 को पटियाला हाउस कोर्ट ने साक्ष्य के अभाव में रफीक शाह और हुसैन फाज़िली को बरी किया तथा तारिक अहमद डार को यूएपीए के तहत दोषी ठहराया।"
+    },
+    "statusAsOf": "2017-02-16"
+  },
+  "heroes": [],
+  "people": [
+    {
+      "name": { "en": "Tariq Ahmed Dar", "hi": "तारिक अहमद डार" },
+      "aliases": [],
+      "role": { "en": "Convicted under UAPA Sections 38 & 39", "hi": "यूएपीए धारा 38 व 39 के तहत दोषी" },
+      "status": "Convicted",
+      "outcome": {
+        "en": "Convicted on 16 February 2017 for terror funding/support; sentenced to time already undergone (~12 years).",
+        "hi": "16 फरवरी 2017 को दोषी ठहराया गया; जेल में बिताई गई अवधि को सजा माना गया।"
+      },
+      "sources": ["Patiala House Court Judgment (16 Feb 2017)"]
+    },
+    {
+      "name": { "en": "Mohammad Rafiq Shah", "hi": "मोहम्मद रफीक शाह" },
+      "aliases": [],
+      "role": { "en": "Tried in Delhi blasts case", "hi": "दिल्ली धमाका मामले में मुकदमा" },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "Acquitted of all charges by Patiala House Court on 16 February 2017.",
+        "hi": "16 फरवरी 2017 को पटियाला हाउस कोर्ट द्वारा सभी आरोपों से बरी।"
+      },
+      "sources": ["Patiala House Court Judgment (16 Feb 2017)"]
+    },
+    {
+      "name": { "en": "Mohammad Hussain Fazili", "hi": "मोहम्मद हुसैन फाज़िली" },
+      "aliases": [],
+      "role": { "en": "Tried in Delhi blasts case", "hi": "दिल्ली धमाका मामले में मुकदमा" },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "Acquitted of all charges by Patiala House Court on 16 February 2017.",
+        "hi": "16 फरवरी 2017 को पटियाला हाउस कोर्ट द्वारा सभी आरोपों से बरी।"
+      },
+      "sources": ["Patiala House Court Judgment (16 Feb 2017)"]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/2005-delhi-bombings/sarojini-nagar-delhi.jpg",
+      "alt": { "en": "New Delhi commercial district", "hi": "नई दिल्ली का व्यापारिक क्षेत्र" },
+      "caption": {
+        "en": "New Delhi; the 29 October 2005 blasts struck Paharganj, Sarojini Nagar, and Govindpuri.",
+        "hi": "नई दिल्ली; 29 अक्टूबर 2005 के धमाके पहाड़गंज, सरोजिनी नगर और गोविंदपुरी में हुए थे।"
+      },
+      "credit": "Marcin Białek",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Delhi_Connaught_Place.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2005 Delhi bombings — Overview and Casualties",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2005_Delhi_bombings",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "2005 Delhi blasts: Patiala House Court Verdict (16 February 2017)",
+      "publisher": "The Indian Express",
+      "url": "https://indianexpress.com/",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "lastVerified": "2026-12-08",
+  "verified": true
+}

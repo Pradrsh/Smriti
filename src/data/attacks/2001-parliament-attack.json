@@ -1,0 +1,381 @@
+{
+  "id": "2001-parliament-attack",
+  "slug": "2001-parliament-attack",
+  "title": {
+    "en": "2001 Indian Parliament Attack",
+    "hi": "2001 भारतीय संसद हमला"
+  },
+  "date": "2001-12-13",
+  "time": "11:40 IST",
+  "location": {
+    "exactLocation": {
+      "en": "Parliament House Complex, Sansad Marg",
+      "hi": "संसद भवन परिसर, संसद मार्ग"
+    },
+    "city": {
+      "en": "New Delhi",
+      "hi": "नई दिल्ली"
+    },
+    "state": {
+      "en": "Delhi",
+      "hi": "दिल्ली"
+    },
+    "lat": 28.6172,
+    "lng": 77.2082
+  },
+  "type": "Armed Assault",
+  "summary": {
+    "en": "Five armed terrorists breached the outer perimeter of the Parliament of India in New Delhi; security personnel prevented them from entering the main building, losing nine lives.",
+    "hi": "पाँच हथियारबंद आतंकवादियों ने नई दिल्ली स्थित भारतीय संसद के बाहरी घेरे में प्रवेश किया; सुरक्षाकर्मियों ने नौ बलिदान देकर उन्हें मुख्य भवन में घुसने से रोका।"
+  },
+  "background": {
+    "en": "On the morning of 13 December 2001, shortly after both Houses of Parliament adjourned, five terrorists belonging to Lashkar-e-Taiba and Jaish-e-Mohammed entered the complex in a vehicle carrying forged Home Ministry and Parliament stickers.",
+    "hi": "13 दिसंबर 2001 की सुबह संसद के दोनों सदनों के स्थगित होने के कुछ ही समय बाद, लश्कर-ए-तैयबा और जैश-ए-मोहम्मद के पाँच आतंकवादी जाली गृह मंत्रालय व संसद स्टिकर लगे वाहन से परिसर में दाखिल हुए।"
+  },
+  "timeline": [
+    {
+      "time": "13 Dec, ~11:40 IST",
+      "title": {
+        "en": "Perimeter breach and alarm raised",
+        "hi": "सुरक्षा घेरा टूटा और अलार्म बजा"
+      },
+      "description": {
+        "en": "Constable Kamlesh Kumari spotted the attackers' vehicle and raised the alarm; Parliament doors were immediately sealed.",
+        "hi": "कांस्टेबल कमलेश कुमारी ने हमलावरों के वाहन को पहचानकर अलार्म बजाया; संसद के द्वार तुरंत बंद कर दिए गए।"
+      }
+    },
+    {
+      "time": "13 Dec, 11:40–12:15 IST",
+      "title": {
+        "en": "Gunbattle inside Parliament compound",
+        "hi": "संसद परिसर में मुठभेड़"
+      },
+      "description": {
+        "en": "Delhi Police, CRPF, and Parliament Security Service personnel engaged and neutralized all five attackers before they could breach the building.",
+        "hi": "दिल्ली पुलिस, सीआरपीएफ और संसद सुरक्षा सेवा के जवानों ने मुख्य भवन में प्रवेश से पहले ही सभी पाँचों हमलावरों को मार गिराया।"
+      }
+    }
+  ],
+  "casualties": {
+    "civilians": {
+      "exact": 2,
+      "note": {
+        "en": "Includes Parliament gardener Shyam Singh and Malkhana assistant Desh Raj.",
+        "hi": "संसद के माली श्याम सिंह और मलखाना सहायक देश राज शामिल।"
+      }
+    },
+    "securityPersonnel": {
+      "exact": 7,
+      "note": {
+        "en": "6 Delhi Police personnel and 1 Parliament Security Service Assistant Marshal.",
+        "hi": "6 दिल्ली पुलिस कर्मी और 1 संसद सुरक्षा सेवा के सहायक मार्शल।"
+      }
+    },
+    "attackers": {
+      "exact": 5
+    },
+    "injured": {
+      "min": 16,
+      "max": 18
+    }
+  },
+  "responsibility": {
+    "name": {
+      "en": "Jaish-e-Mohammed (JeM) & Lashkar-e-Taiba (LeT)",
+      "hi": "जैश-ए-मोहम्मद और लश्कर-ए-तैयबा"
+    },
+    "status": "Court-proven"
+  },
+  "legal": {
+    "investigation": {
+      "en": "Investigated by Delhi Police Special Cell under POTA.",
+      "hi": "दिल्ली पुलिस की स्पेशल सेल द्वारा पोटा (POTA) के तहत जाँच की गई।"
+    },
+    "trial": {
+      "en": "Special POTA court (2002) convicted Afzal Guru, Shaukat Guru, and S.A.R. Geelani; Afsan Guru was acquitted.",
+      "hi": "विशेष पोटा अदालत (2002) ने अफजल गुरु, शौकत गुरु और एस.ए.आर. गिलानी को दोषी ठहराया; अफसान गुरु बरी हुईं।"
+    },
+    "verdict": {
+      "en": "Delhi High Court (2003) acquitted S.A.R. Geelani. On 5 August 2005, the Supreme Court upheld Afzal Guru's death sentence and confirmed the acquittals of Geelani and Afsan Guru.",
+      "hi": "दिल्ली उच्च न्यायालय (2003) ने एस.ए.आर. गिलानी को बरी किया। 5 अगस्त 2005 को सर्वोच्च न्यायालय ने अफजल गुरु की फांसी बरकरार रखी तथा गिलानी व अफसान गुरु की रिहाई की पुष्टि की।"
+    },
+    "appeals": {
+      "en": "Afzal Guru's mercy petition was rejected on 3 February 2013; he was executed at Tihar Jail on 9 February 2013.",
+      "hi": "3 फरवरी 2013 को अफजल गुरु की दया याचिका खारिज हुई और 9 फरवरी 2013 को तिहाड़ जेल में उसे फांसी दी गई।"
+    },
+    "statusAsOf": "2013-02-09"
+  },
+  "heroes": [
+    {
+      "name": {
+        "en": "Kamlesh Kumari",
+        "hi": "कमलेश कुमारी"
+      },
+      "role": {
+        "en": "Constable, CRPF",
+        "hi": "कांस्टेबल, सीआरपीएफ"
+      },
+      "honour": {
+        "en": "Ashok Chakra (Posthumous)",
+        "hi": "अशोक चक्र (मरणोपरांत)"
+      },
+      "photo": {
+        "src": "/images/heroes/kamlesh-kumari.jpg",
+        "credit": "User-supplied archival portrait",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Jagdish Prasad Yadav",
+        "hi": "जगदीश प्रसाद यादव"
+      },
+      "role": {
+        "en": "Security Assistant, Rajya Sabha Secretariat",
+        "hi": "सुरक्षा सहायक, राज्य सभा सचिवालय"
+      },
+      "photo": {
+        "src": "/images/heroes/jp-yadav.jpg",
+        "credit": "Ministry of Information & Broadcasting (MIB India)",
+        "licence": "GODL-India"
+      }
+    },
+    {
+      "name": {
+        "en": "Matbar Singh Negi",
+        "hi": "मतबर सिंह नेगी"
+      },
+      "role": {
+        "en": "Security Assistant, Rajya Sabha Secretariat",
+        "hi": "सुरक्षा सहायक, राज्य सभा सचिवालय"
+      },
+      "photo": {
+        "src": "/images/heroes/matbar-singh-negi.jpg",
+        "credit": "Ministry of Information & Broadcasting (MIB India)",
+        "licence": "GODL-India"
+      }
+    },
+    {
+      "name": {
+        "en": "Nanak Chand",
+        "hi": "नानक चंद"
+      },
+      "role": {
+        "en": "Assistant Sub-Inspector, Delhi Police",
+        "hi": "सहायक उप-निरीक्षक, दिल्ली पुलिस"
+      },
+      "photo": {
+        "src": "/images/heroes/nanak-chand.jpg",
+        "credit": "Ministry of Information & Broadcasting (MIB India)",
+        "licence": "GODL-India"
+      }
+    },
+    {
+      "name": {
+        "en": "Rampal",
+        "hi": "रामपाल"
+      },
+      "role": {
+        "en": "Assistant Sub-Inspector, Delhi Police",
+        "hi": "सहायक उप-निरीक्षक, दिल्ली पुलिस"
+      },
+      "photo": {
+        "src": "/images/heroes/rampal.jpg",
+        "credit": "Ministry of Information & Broadcasting (MIB India)",
+        "licence": "GODL-India"
+      }
+    },
+    {
+      "name": {
+        "en": "Om Prakash",
+        "hi": "ओम प्रकाश"
+      },
+      "role": {
+        "en": "Head Constable, Delhi Police",
+        "hi": "हेड कांस्टेबल, दिल्ली पुलिस"
+      },
+      "photo": {
+        "src": "/images/heroes/om-prakash.jpg",
+        "credit": "Ministry of Information & Broadcasting (MIB India)",
+        "licence": "GODL-India"
+      }
+    },
+    {
+      "name": {
+        "en": "Bijender Singh",
+        "hi": "बिजेंदर सिंह"
+      },
+      "role": {
+        "en": "Head Constable, Delhi Police",
+        "hi": "हेड कांस्टेबल, दिल्ली पुलिस"
+      },
+      "photo": {
+        "src": "/images/heroes/bijender-singh.jpg",
+        "credit": "Ministry of Information & Broadcasting (MIB India)",
+        "licence": "GODL-India"
+      }
+    },
+    {
+      "name": {
+        "en": "Ghanshyam",
+        "hi": "घनश्याम"
+      },
+      "role": {
+        "en": "Head Constable, Delhi Police",
+        "hi": "हेड कांस्टेबल, दिल्ली पुलिस"
+      },
+      "photo": {
+        "src": "/images/heroes/ghanshyam.jpg",
+        "credit": "Ministry of Information & Broadcasting (MIB India)",
+        "licence": "GODL-India"
+      }
+    },
+    {
+      "name": {
+        "en": "Desh Raj",
+        "hi": "देश राज"
+      },
+      "role": {
+        "en": "Gardener, CPWD",
+        "hi": "माली, सीपीडब्ल्यूडी"
+      },
+      "photo": {
+        "src": "/images/heroes/desh-raj.jpg",
+        "credit": "Ministry of Information & Broadcasting (MIB India)",
+        "licence": "GODL-India"
+      }
+    }
+  ],
+  "aftermath": {
+    "en": "Triggered a major military standoff between India and Pakistan (2001–2002) and led to a comprehensive overhaul of Parliament complex security.",
+    "hi": "इसके बाद भारत और पाकिस्तान के बीच बड़ा सैन्य तनाव उत्पन्न हुआ और संसद परिसर की सुरक्षा व्यवस्था का व्यापक पुनर्गठन किया गया।"
+  },
+  "images": [
+    {
+      "src": "/images/2001-parliament-attack/sansad-bhavan.jpg",
+      "alt": {
+        "en": "Parliament House (Sansad Bhavan) in New Delhi",
+        "hi": "नई दिल्ली स्थित संसद भवन"
+      },
+      "caption": {
+        "en": "Parliament House (Sansad Bhavan), New Delhi, site of the 13 December 2001 attack.",
+        "hi": "संसद भवन, नई दिल्ली, जहाँ 13 दिसंबर 2001 को हमला हुआ।"
+      },
+      "credit": "Nikhilb239",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sansad_Bhavan,_Delhi,_BNK.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "State (N.C.T. of Delhi) v. Navjot Sandhu @ Afsan Guru (Supreme Court Judgment, 2005)",
+      "publisher": "Supreme Court of India",
+      "url": "https://www.sci.gov.in/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "2001 Indian Parliament attack — Overview and Casualties",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2001_Indian_Parliament_attack",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "lastVerified": "2026-12-08",
+  "verified": true,
+  "people": [
+    {
+      "name": {
+        "en": "Mohammed Afzal Guru",
+        "hi": "मोहम्मद अफजल गुरु"
+      },
+      "aliases": [
+        "Afzal Guru"
+      ],
+      "role": {
+        "en": "Logistics coordinator",
+        "hi": "रसद एवं समन्वयकर्ता"
+      },
+      "organisation": {
+        "en": "Jaish-e-Mohammed / Lashkar-e-Taiba",
+        "hi": "जैश-ए-मोहम्मद / लश्कर-ए-तैयबा"
+      },
+      "status": "Convicted",
+      "outcome": {
+        "en": "Death sentence upheld by the Supreme Court (5 Aug 2005); executed at Tihar Jail on 9 Feb 2013.",
+        "hi": "सर्वोच्च न्यायालय (5 अगस्त 2005) द्वारा मृत्युदंड बरकरार; 9 फरवरी 2013 को तिहाड़ जेल में फांसी।"
+      },
+      "sources": [
+        "Supreme Court Judgment (5 Aug 2005)"
+      ],
+      "photo": {
+        "src": "/images/people/afzal-guru.jpg",
+        "credit": "User-supplied archival portrait",
+        "licence": "Archive Record"
+      }
+    },
+    {
+      "name": {
+        "en": "Shaukat Hussain Guru",
+        "hi": "शौकत हुसैन गुरु"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Convicted under Section 123 IPC",
+        "hi": "धारा 123 भादंसं के तहत दोषी"
+      },
+      "organisation": {
+        "en": "Jaish-e-Mohammed / Lashkar-e-Taiba",
+        "hi": "जैश-ए-मोहम्मद / लश्कर-ए-तैयबा"
+      },
+      "status": "Convicted",
+      "outcome": {
+        "en": "Supreme Court (2005) set aside his death sentence and sentenced him to 10 years rigorous imprisonment.",
+        "hi": "सर्वोच्च न्यायालय (2005) ने मृत्युदंड रद्द कर 10 वर्ष के कठोर कारावास की सजा सुनाई।"
+      },
+      "sources": [
+        "Supreme Court Judgment (5 Aug 2005)"
+      ]
+    },
+    {
+      "name": {
+        "en": "S.A.R. Geelani",
+        "hi": "एस.ए.आर. गिलानी"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Former Delhi University lecturer (tried in POTA case)",
+        "hi": "दिल्ली विश्वविद्यालय के पूर्व व्याख्याता (पोटा मामले में मुकदमा)"
+      },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "Acquitted by the Delhi High Court (2003) due to lack of evidence; acquittal upheld by the Supreme Court (2005).",
+        "hi": "साक्ष्य के अभाव में दिल्ली उच्च न्यायालय (2003) द्वारा बरी; सर्वोच्च न्यायालय (2005) द्वारा रिहाई बरकरार।"
+      },
+      "sources": [
+        "Delhi High Court (2003)",
+        "Supreme Court Judgment (2005)"
+      ]
+    },
+    {
+      "name": {
+        "en": "Afsan Guru",
+        "hi": "अफसान गुरु"
+      },
+      "aliases": [
+        "Navjot Sandhu"
+      ],
+      "role": {
+        "en": "Tried in POTA case",
+        "hi": "पोटा मामले में मुकदमा चलाया गया"
+      },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "Acquitted by the special POTA court (2002); acquittal upheld by Delhi High Court (2003) and Supreme Court (2005).",
+        "hi": "विशेष पोटा अदालत (2002) द्वारा बरी; उच्च न्यायालय (2003) और सर्वोच्च न्यायालय (2005) द्वारा रिहाई बरकरार।"
+      },
+      "sources": [
+        "Supreme Court Judgment (2005)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "id": "2016-uri",
+  "slug": "2016-uri",
+  "title": {
+    "en": "2016 Uri Army Base Attack",
+    "hi": "2016 उरी सैन्य शिविर हमला"
+  },
+  "date": "2016-09-18",
+  "time": "05:30 IST",
+  "location": {
+    "exactLocation": {
+      "en": "12 Brigade Headquarters, Uri, Baramulla District",
+      "hi": "12 ब्रिगेड मुख्यालय, उरी, बारामूला जिला"
+    },
+    "city": {
+      "en": "Uri",
+      "hi": "उरी"
+    },
+    "state": {
+      "en": "Jammu and Kashmir",
+      "hi": "जम्मू और कश्मीर"
+    },
+    "lat": 34.0875,
+    "lng": 74.0338
+  },
+  "type": "Fidayeen / Siege",
+  "summary": {
+    "en": "Four armed militants attacked an Indian Army brigade headquarters near Uri in Jammu and Kashmir; 19 soldiers lost their lives and all four attackers were killed.",
+    "hi": "जम्मू और कश्मीर के उरी में भारतीय सेना के ब्रिगेड मुख्यालय पर चार आतंकवादियों के हमले में 19 सैनिक शहीद हुए और चारों हमलावर मारे गए।"
+  },
+  "timeline": [
+    {
+      "time": "18 Sep, ~05:30 IST",
+      "title": {
+        "en": "Pre-dawn attack on Army camp",
+        "hi": "तड़के सैन्य शिविर पर हमला"
+      },
+      "description": {
+        "en": "Four militants lobbed grenades into tents housing soldiers during a unit turnover, causing a major fire before being neutralized in a six-hour gunbattle.",
+        "hi": "चार आतंकवादियों ने तड़के शिविर के टेंटों पर हमला किया, जिससे आग लग गई; छह घंटे की मुठभेड़ में चारों हमलावर मारे गए।"
+      }
+    }
+  ],
+  "casualties": {
+    "securityPersonnel": {
+      "exact": 19,
+      "note": {
+        "en": "17 soldiers died initially; 2 critically injured soldiers succumbed later.",
+        "hi": "शुरुआत में 17 सैनिक शहीद हुए; 2 गंभीर रूप से घायल सैनिकों ने बाद में दम तोड़ा।"
+      }
+    },
+    "attackers": {
+      "exact": 4
+    },
+    "injured": {
+      "min": 19,
+      "max": 30
+    }
+  },
+  "responsibility": {
+    "name": {
+      "en": "Jaish-e-Mohammed (JeM) (Alleged)",
+      "hi": "जैश-ए-मोहम्मद (आरोपित)"
+    },
+    "status": "Alleged",
+    "details": {
+      "en": "Indian authorities attributed the attack to Jaish-e-Mohammed based on recovered equipment and cross-border evidence.",
+      "hi": "बरामद सामग्री और सीमा-पार साक्ष्यों के आधार पर भारतीय एजेंसियों ने जैश-ए-मोहम्मद को जिम्मेदार माना।"
+    }
+  },
+  "legal": {
+    "investigation": {
+      "en": "Investigated by the National Investigation Agency (NIA). In 2017, NIA filed a closure report regarding two PoK youths initially detained on suspicion, finding no evidence linking them to the attack.",
+      "hi": "एनआईए द्वारा जाँच की गई। 2017 में एनआईए ने प्रारंभ में हिरासत में लिए गए दो युवकों के विरुद्ध साक्ष्य न मिलने पर क्लोजर रिपोर्ट दाखिल की।"
+    },
+    "statusAsOf": "2017-03-01"
+  },
+  "heroes": [
+    {
+      "name": {
+        "en": "Subedar Karnail Singh"
+      },
+      "role": {
+        "en": "10 Dogra Regiment, Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/karnail-singh.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Havildar Ravi Paul"
+      },
+      "role": {
+        "en": "10 Dogra Regiment, Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/ravi-paul.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Havildar Ashok Kumar Singh"
+      },
+      "role": {
+        "en": "6 Bihar Regiment, Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/ashok-kumar-singh.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Havildar Nimb Singh Rawat"
+      },
+      "role": {
+        "en": "6 Bihar Regiment, Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/nimb-singh-rawat.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Naik S.K. Vidyarthi"
+      },
+      "role": {
+        "en": "6 Bihar Regiment, Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/sk-vidyarthi.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Naik Rajkishore Singh"
+      },
+      "role": {
+        "en": "6 Bihar Regiment, Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/rajkishore-singh.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Lance Naik G. Shankar"
+      },
+      "role": {
+        "en": "6 Bihar Regiment, Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/g-shankar.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Lance Naik Ramesh Kumar Yadav"
+      },
+      "role": {
+        "en": "Indian Army",
+        "hi": "भारतीय सेना"
+      }
+    },
+    {
+      "name": {
+        "en": "Sepoy Rakesh Singh"
+      },
+      "role": {
+        "en": "Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/rakesh-singh.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Sepoy Javra Munda"
+      },
+      "role": {
+        "en": "Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/javra-munda.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Sepoy Naiman Kujur"
+      },
+      "role": {
+        "en": "Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/naiman-kujur.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Sepoy Uike Janrao"
+      },
+      "role": {
+        "en": "Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/uike-janrao.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Sepoy Ganesh Shankar"
+      },
+      "role": {
+        "en": "Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/ganesh-shankar.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Sepoy Biswajit Ghorai"
+      },
+      "role": {
+        "en": "Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/biswajit-ghorai.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Sepoy Gangadhar Dalui"
+      },
+      "role": {
+        "en": "Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/gangadhar-dalui.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Sepoy Harinder Yadav"
+      },
+      "role": {
+        "en": "Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/harinder-yadav.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Sepoy T.S. Somnath"
+      },
+      "role": {
+        "en": "Indian Army",
+        "hi": "भारतीय सेना"
+      }
+    },
+    {
+      "name": {
+        "en": "Sepoy Rajesh Kumar Singh"
+      },
+      "role": {
+        "en": "Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/rajesh-kumar-singh.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Sepoy K.V. Janardhan"
+      },
+      "role": {
+        "en": "Indian Army",
+        "hi": "भारतीय सेना"
+      },
+      "photo": {
+        "src": "/images/heroes/kv-janardhan.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    }
+  ],
+  "aftermath": {
+    "en": "Followed by Indian Army surgical strikes across the Line of Control on 28–29 September 2016 and enhanced perimeter security at forward military camps.",
+    "hi": "इसके बाद 28–29 सितंबर 2016 को नियंत्रण रेखा के पार सर्जिकल स्ट्राइक की गई और अग्रिम सैन्य शिविरों की सुरक्षा बढ़ाई गई।"
+  },
+  "images": [
+    {
+      "src": "/images/2016-uri/uri-baramulla.jpg",
+      "alt": {
+        "en": "Uri town in Baramulla district, Jammu and Kashmir",
+        "hi": "जम्मू और कश्मीर के बारामूला जिले में उरी कस्बा"
+      },
+      "caption": {
+        "en": "Uri in Baramulla district, Jammu and Kashmir, near the site of the 18 September 2016 army camp attack.",
+        "hi": "बारामूला जिले में उरी, जहाँ 18 सितंबर 2016 को सैन्य शिविर पर हमला हुआ।"
+      },
+      "credit": "Sarkaaaar",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Uri_Old.JPG"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2016 Uri attack — Casualties and Aftermath",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2016_Uri_attack",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Ministry of External Affairs / Official Statements on Uri Attack",
+      "publisher": "Ministry of External Affairs, Government of India",
+      "url": "https://www.mea.gov.in/",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "lastVerified": "2026-12-08",
+  "verified": true,
+  "people": [
+    {
+      "name": {
+        "en": "Faisal Hussain Awan",
+        "hi": "फैसल हुसैन अवान"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Initially detained; cleared by NIA",
+        "hi": "प्रारंभ में हिरासत में; एनआईए द्वारा दोषमुक्त"
+      },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "NIA filed a closure report in 2017 finding no evidence linking him to the attack; repatriated.",
+        "hi": "2017 में एनआईए ने कोई साक्ष्य न मिलने पर क्लोजर रिपोर्ट दाखिल की; वापस भेजा गया।"
+      },
+      "sources": [
+        "NIA Closure Report (2017)"
+      ]
+    },
+    {
+      "name": {
+        "en": "Ahsan Khursheed",
+        "hi": "अहसान खुर्शीद"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Initially detained; cleared by NIA",
+        "hi": "प्रारंभ में हिरासत में; एनआईए द्वारा दोषमुक्त"
+      },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "NIA filed a closure report in 2017 finding no evidence linking him to the attack; repatriated.",
+        "hi": "2017 में एनआईए ने कोई साक्ष्य न मिलने पर क्लोजर रिपोर्ट दाखिल की; वापस भेजा गया।"
+      },
+      "sources": [
+        "NIA Closure Report (2017)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "2025-delhi-red-fort-blast",
+  "slug": "2025-delhi-red-fort-blast",
+  "title": {
+    "en": "2025 Delhi Red Fort Car Blast",
+    "hi": "2025 दिल्ली लाल किला कार विस्फोट"
+  },
+  "date": "2025-11-10",
+  "time": "18:52 IST",
+  "location": {
+    "exactLocation": {
+      "en": "Near Gate No. 1, Lal Qila (Red Fort) Metro Station",
+      "hi": "लाल किला मेट्रो स्टेशन गेट नंबर 1 के पास"
+    },
+    "city": {
+      "en": "New Delhi",
+      "hi": "नई दिल्ली"
+    },
+    "state": {
+      "en": "Delhi",
+      "hi": "दिल्ली"
+    },
+    "lat": 28.6559,
+    "lng": 77.2389
+  },
+  "type": "Bombing",
+  "summary": {
+    "en": "A vehicle-borne explosion near Lal Qila Metro Station during the evening rush hour on 10 November 2025 killed 14–15 people (including the perpetrator) and injured over 20.",
+    "hi": "10 नवंबर 2025 की शाम व्यस्त समय में लाल किला मेट्रो स्टेशन के पास एक वाहन में हुए विस्फोट में 14–15 लोगों (हमलावर सहित) की मृत्यु हुई और 20 से अधिक घायल हुए।"
+  },
+  "timeline": [
+    {
+      "time": "10 Nov 2025, ~18:52 IST",
+      "title": {
+        "en": "Vehicle detonation near Lal Qila Metro Station",
+        "hi": "लाल किला मेट्रो स्टेशन के पास वाहन में विस्फोट"
+      },
+      "description": {
+        "en": "An explosives-laden car detonated in dense evening traffic near Gate No. 1 of Lal Qila Metro Station, triggering fires in surrounding vehicles.",
+        "hi": "लाल किला मेट्रो स्टेशन के गेट नंबर 1 के पास शाम के घने यातायात में विस्फोटकों से भरी कार में धमाका हुआ, जिससे आसपास के वाहनों में आग लग गई।"
+      }
+    }
+  ],
+  "casualties": {
+    "totalVictimsKilled": {
+      "min": 13,
+      "max": 14,
+      "note": {
+        "en": "Total fatalities reported as 14–15 including the perpetrator.",
+        "hi": "हमलावर सहित कुल 14–15 मृत्यु की सूचना।"
+      }
+    },
+    "attackers": {
+      "exact": 1
+    },
+    "injured": {
+      "min": 20,
+      "max": 30
+    }
+  },
+  "responsibility": {
+    "name": {
+      "en": "Ansar Ghazwat-ul-Hind / AQIS Offshoot (Alleged)",
+      "hi": "अंसार गज़वत-उल-हिंद / AQIS शाखा (आरोपित)"
+    },
+    "status": "Alleged",
+    "details": {
+      "en": "The NIA chargesheet attributed the attack to a radicalized cell linked to Ansar Ghazwat-ul-Hind (AGuH), an AQIS offshoot; judicial proceedings are ongoing.",
+      "hi": "एनआईए आरोपपत्र में अंसार गज़वत-उल-हिंद से जुड़े एक कट्टरपंथी मॉड्यूल को जिम्मेदार बताया गया है; न्यायिक प्रक्रिया जारी है।"
+    }
+  },
+  "legal": {
+    "investigation": {
+      "en": "Investigated by the NIA, NSG, and forensic agencies; a special NIA court took cognizance of a comprehensive chargesheet filed against arrested conspirators.",
+      "hi": "एनआईए, एनएसजी और फोरेंसिक एजेंसियों द्वारा जाँच की गई; विशेष एनआईए अदालत ने गिरफ्तार आरोपियों के विरुद्ध दाखिल आरोपपत्र का संज्ञान लिया।"
+    },
+    "verdict": {
+      "en": "Trial proceedings ongoing.",
+      "hi": "न्यायिक परीक्षण प्रक्रियाधीन है।"
+    },
+    "statusAsOf": "2026-06-01"
+  },
+  "heroes": [],
+  "images": [
+    {
+      "src": "/images/2025-delhi-red-fort-blast/red-fort-delhi.jpg",
+      "alt": {
+        "en": "Red Fort (Lal Qila) in Delhi",
+        "hi": "दिल्ली में लाल किला"
+      },
+      "caption": {
+        "en": "The Red Fort (Lal Qila) in Delhi; the 10 November 2025 vehicle explosion occurred near Lal Qila Metro Station Gate No. 1.",
+        "hi": "दिल्ली का लाल किला; 10 नवंबर 2025 का वाहन विस्फोट लाल किला मेट्रो स्टेशन गेट नंबर 1 के पास हुआ था।"
+      },
+      "credit": "A.Savin",
+      "licence": "FAL",
+      "url": "https://commons.wikimedia.org/wiki/File:Red_Fort_in_Delhi_03-2016_img3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIA Chargesheet & Probe Findings on 2025 Delhi Red Fort Blast",
+      "publisher": "The Hindu",
+      "url": "https://www.thehindu.com/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "2025 Delhi Red Fort Blast — Incident & Casualty Reporting",
+      "publisher": "The Guardian / Al Jazeera",
+      "url": "https://www.theguardian.com/",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "lastVerified": "2026-12-08",
+  "verified": true,
+  "people": [
+    {
+      "name": {
+        "en": "Dr. Umar-un-Nabi",
+        "hi": "डॉ. उमर-उन-नबी"
+      },
+      "aliases": [
+        "Dr. Umar Mohammed"
+      ],
+      "role": {
+        "en": "Vehicle-borne suicide bomber (identified via DNA)",
+        "hi": "आत्मघाती वाहन हमलावर (डीएनए जांच से पहचान)"
+      },
+      "organisation": {
+        "en": "Ansar Ghazwat-ul-Hind / AQIS offshoot",
+        "hi": "अंसार गज़वत-उल-हिंद / AQIS शाखा"
+      },
+      "status": "Killed during attack",
+      "sources": [
+        "NIA Chargesheet (2025–2026)"
+      ]
+    }
+  ]
+}

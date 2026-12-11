@@ -1,0 +1,106 @@
+{
+  "id": "2010-pune-german-bakery",
+  "slug": "2010-pune-german-bakery",
+  "title": {
+    "en": "2010 Pune German Bakery Bombing",
+    "hi": "2010 पुणे जर्मन बेकरी विस्फोट"
+  },
+  "date": "2010-02-13",
+  "time": "19:15 IST",
+  "location": {
+    "exactLocation": { "en": "German Bakery, Koregaon Park", "hi": "जर्मन बेकरी, कोरेगाँव पार्क" },
+    "city": { "en": "Pune", "hi": "पुणे" },
+    "state": { "en": "Maharashtra", "hi": "महाराष्ट्र" },
+    "lat": 18.5362,
+    "lng": 73.8940
+  },
+  "type": "Bombing",
+  "summary": {
+    "en": "An improvised explosive device detonated inside the German Bakery in Pune's Koregaon Park on 13 February 2010, killing 17 people and injuring 58–60.",
+    "hi": "13 फरवरी 2010 को पुणे के कोरेगाँव पार्क स्थित जर्मन बेकरी में हुए बम विस्फोट में 17 लोगों की मृत्यु हुई और 58–60 घायल हुए।"
+  },
+  "timeline": [
+    {
+      "time": "13 Feb, ~19:15 IST",
+      "title": { "en": "Explosion inside German Bakery", "hi": "जर्मन बेकरी में विस्फोट" },
+      "description": {
+        "en": "An unattended bag containing an RDX-based device exploded inside the crowded bakery.",
+        "hi": "भीड़भाड़ वाली बेकरी के भीतर रखे बैग में विस्फोट हुआ।"
+      }
+    }
+  ],
+  "casualties": {
+    "totalVictimsKilled": { "exact": 17 },
+    "injured": { "min": 58, "max": 60 }
+  },
+  "responsibility": {
+    "name": { "en": "Lashkar-e-Taiba / Indian Mujahideen (Alleged)", "hi": "लश्कर-ए-तैयबा / इंडियन मुजाहिदीन (आरोपित)" },
+    "status": "Alleged",
+    "details": {
+      "en": "In March 2016, the Bombay High Court acquitted Himayat Baig of UAPA terror conspiracy charges while upholding lesser charges under the Explosive Substances Act and commuting his death sentence to life imprisonment; cross-appeals went to the Supreme Court.",
+      "hi": "मार्च 2016 में बॉम्बे उच्च न्यायालय ने हिमायत बेग को यूएपीए के मुख्य आतंकी षड्यंत्र आरोपों से बरी कर मृत्युदंड को आजीवन कारावास में बदला।"
+    }
+  },
+  "legal": {
+    "investigation": {
+      "en": "Investigated by the Maharashtra ATS.",
+      "hi": "महाराष्ट्र एटीएस द्वारा जाँच की गई।"
+    },
+    "trial": {
+      "en": "In April 2013, a Pune Sessions Court convicted Mirza Himayat Baig and sentenced him to death.",
+      "hi": "अप्रैल 2013 में पुणे सत्र न्यायालय ने मिर्जा हिमायत बेग को दोषी ठहराकर मृत्युदंड सुनाया।"
+    },
+    "verdict": {
+      "en": "On 17 March 2016, the Bombay High Court acquitted Baig of UAPA terror charges, upheld conviction under Explosive Substances Act / forgery, and commuted the sentence to life imprisonment.",
+      "hi": "17 मार्च 2016 को बॉम्बे उच्च न्यायालय ने यूएपीए आरोपों से बरी किया तथा विस्फोटक अधिनियम के तहत आजीवन कारावास की सजा दी।"
+    },
+    "appeals": {
+      "en": "Cross-appeals by the State of Maharashtra and Himayat Baig were filed before the Supreme Court.",
+      "hi": "महाराष्ट्र सरकार और हिमायत बेग दोनों द्वारा सर्वोच्च न्यायालय में अपील दायर की गई।"
+    },
+    "statusAsOf": "2016-03-17"
+  },
+  "heroes": [],
+  "people": [
+    {
+      "name": { "en": "Mirza Himayat Baig", "hi": "मिर्जा हिमायत बेग" },
+      "aliases": ["Himayat Baig"],
+      "role": { "en": "Convicted under Explosive Substances Act; acquitted of UAPA terror charges", "hi": "विस्फोटक अधिनियम के तहत दोषी; यूएपीए आरोपों से बरी" },
+      "status": "Convicted",
+      "outcome": {
+        "en": "Bombay High Court (17 Mar 2016) acquitted him of UAPA terror charges and commuted death sentence to life imprisonment.",
+        "hi": "बॉम्बे उच्च न्यायालय (17 मार्च 2016) ने यूएपीए आरोपों से बरी कर मृत्युदंड को आजीवन कारावास में बदला।"
+      },
+      "sources": ["Bombay High Court Judgment (17 Mar 2016)"]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/2010-pune-german-bakery/koregaon-park-pune.jpg",
+      "alt": { "en": "Koregaon Park area in Pune", "hi": "पुणे का कोरेगाँव पार्क क्षेत्र" },
+      "caption": {
+        "en": "Koregaon Park, Pune — neighbourhood of the 13 February 2010 German Bakery bombing.",
+        "hi": "कोरेगाँव पार्क, पुणे — 13 फरवरी 2010 के जर्मन बेकरी विस्फोट का क्षेत्र।"
+      },
+      "credit": "DesiBoy101",
+      "licence": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:St_Laurn_Hotel_in_Koregaon_Park,_Pune.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2010 Pune bombing — Overview and Legal Proceedings",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2010_Pune_bombing",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Bombay High Court Commutes Himayat Baig's Death Sentence (March 2016)",
+      "publisher": "The Hindu",
+      "url": "https://www.thehindu.com/",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "lastVerified": "2026-12-08",
+  "verified": true
+}

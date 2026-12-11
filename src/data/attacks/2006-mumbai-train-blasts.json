@@ -1,0 +1,165 @@
+{
+  "id": "2006-mumbai-train-blasts",
+  "slug": "2006-mumbai-train-blasts",
+  "title": {
+    "en": "2006 Mumbai Suburban Train Bombings (7/11)",
+    "hi": "2006 मुंबई लोकल ट्रेन बम धमाके (7/11)"
+  },
+  "date": "2006-07-11",
+  "time": "18:24 IST",
+  "location": {
+    "exactLocation": {
+      "en": "Western Railway Suburban Line (Matunga Road, Mahim, Bandra, Khar Road, Jogeshwari, Borivali, Mira Road)",
+      "hi": "पश्चिम रेलवे उपनगरीय लाइन (माटुंगा रोड, माहिम, बांद्रा, खार रोड, जोगेश्वरी, बोरीवली, मीरा रोड)"
+    },
+    "city": {
+      "en": "Mumbai",
+      "hi": "मुंबई"
+    },
+    "state": {
+      "en": "Maharashtra",
+      "hi": "महाराष्ट्र"
+    },
+    "lat": 19.0419,
+    "lng": 72.8464
+  },
+  "type": "Bombing",
+  "summary": {
+    "en": "Seven synchronized explosions in first-class compartments of Mumbai's Western Railway suburban trains during the evening rush hour killed 187–189 commuters and injured over 800.",
+    "hi": "शाम के व्यस्त समय में मुंबई की पश्चिम रेलवे की लोकल ट्रेनों के प्रथम श्रेणी डिब्बों में सात समन्वित विस्फोटों में 187–189 यात्रियों की मृत्यु हुई और 800 से अधिक घायल हुए।"
+  },
+  "timeline": [
+    {
+      "time": "11 Jul, 18:24–18:35 IST",
+      "title": {
+        "en": "Seven blasts in eleven minutes",
+        "hi": "ग्यारह मिनट में सात विस्फोट"
+      },
+      "description": {
+        "en": "Seven pressure-cooker devices detonated across northbound suburban trains on the Western Line.",
+        "hi": "पश्चिम लाइन की उत्तर-दिशा वाली उपनगरीय ट्रेनों में ग्यारह मिनट के भीतर सात विस्फोट हुए।"
+      }
+    }
+  ],
+  "casualties": {
+    "totalVictimsKilled": {
+      "min": 187,
+      "max": 189,
+      "note": {
+        "en": "Official and court records cite 187 to 189 fatalities.",
+        "hi": "आधिकारिक और न्यायालयी अभिलेखों में 187 से 189 मृत्यु दर्ज हैं।"
+      }
+    },
+    "injured": {
+      "min": 800,
+      "max": 829
+    }
+  },
+  "responsibility": {
+    "name": {
+      "en": "Unsolved / Convictions Overturned on Appeal",
+      "hi": "अनसुलझा / अपील पर दोषसिद्धि रद्द"
+    },
+    "status": "Unsolved",
+    "details": {
+      "en": "In July 2025, the Bombay High Court acquitted all 12 men convicted by the 2015 special MCOCA court, holding that the prosecution failed to prove guilt beyond reasonable doubt.",
+      "hi": "जुलाई 2025 में बॉम्बे उच्च न्यायालय ने 2015 की विशेष मकोका अदालत द्वारा दोषी ठहराए गए सभी 12 लोगों को बरी कर दिया।"
+    }
+  },
+  "legal": {
+    "investigation": {
+      "en": "Investigated by the Maharashtra Anti-Terrorism Squad (ATS).",
+      "hi": "महाराष्ट्र आतंकवाद निरोधी दस्ते (एटीएस) द्वारा जाँच की गई।"
+    },
+    "trial": {
+      "en": "On 30 September 2015, a special MCOCA court convicted 12 of 13 accused (5 sentenced to death, 7 to life imprisonment) and acquitted 1.",
+      "hi": "30 सितंबर 2015 को विशेष मकोका अदालत ने 13 में से 12 आरोपियों को दोषी ठहराया (5 को मृत्युदंड, 7 को आजीवन कारावास) और 1 को बरी किया।"
+    },
+    "verdict": {
+      "en": "On 21 July 2025, a Bombay High Court division bench quashed all 12 convictions and ordered the immediate release of the surviving 11 acquitted men.",
+      "hi": "21 जुलाई 2025 को बॉम्बे उच्च न्यायालय ने सभी 12 दोषसिद्धियाँ रद्द कर दीं और जीवित 11 बरी किए गए व्यक्तियों की रिहाई का आदेश दिया।"
+    },
+    "appeals": {
+      "en": "In July 2025, the Supreme Court stayed the High Court judgment from operating as precedent while clarifying that the release of the acquitted men would not be reversed.",
+      "hi": "जुलाई 2025 में सर्वोच्च न्यायालय ने उच्च न्यायालय के फैसले को नज़ीर बनने पर रोक लगाई, परंतु बरी किए गए लोगों की रिहाई बरकरार रखी।"
+    },
+    "statusAsOf": "2025-07-31"
+  },
+  "heroes": [],
+  "aftermath": {
+    "en": "Strengthened suburban rail security checks and CCTV deployment across Mumbai's railway network.",
+    "hi": "मुंबई के उपनगरीय रेल नेटवर्क में सुरक्षा जाँच और सीसीटीवी निगरानी को सुदृढ़ किया गया।"
+  },
+  "images": [
+    {
+      "src": "/images/2006-mumbai-train-blasts/mumbai-suburban-emu.jpg",
+      "alt": {
+        "en": "Mumbai Suburban Railway EMU train",
+        "hi": "मुंबई उपनगरीय रेलवे ईएमयू लोकल ट्रेन"
+      },
+      "caption": {
+        "en": "A Mumbai Suburban Railway EMU train; seven blasts struck Western Line local trains on 11 July 2006.",
+        "hi": "मुंबई उपनगरीय रेलवे की लोकल ट्रेन; 11 जुलाई 2006 को पश्चिम लाइन की ट्रेनों में सात धमाके हुए।"
+      },
+      "credit": "WillaMissionary",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Mumbai_suburban_railway_emu_1.JPG"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bombay High Court Acquittal in 2006 7/11 Mumbai Train Blasts Case (July 2025)",
+      "publisher": "The Hindu",
+      "url": "https://www.thehindu.com/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Supreme Court Stay on Precedent While Preserving Acquitted Release (July 2025)",
+      "publisher": "DD News",
+      "url": "https://ddnews.gov.in/",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "lastVerified": "2026-12-08",
+  "verified": true,
+  "people": [
+    {
+      "name": {
+        "en": "Wahid Shaikh",
+        "hi": "वाहिद शेख"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Tried in MCOCA case",
+        "hi": "मकोका मामले में मुकदमा चलाया गया"
+      },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "Acquitted by the special MCOCA court on 30 September 2015.",
+        "hi": "30 सितंबर 2015 को विशेष मकोका अदालत द्वारा बरी।"
+      },
+      "sources": [
+        "Special MCOCA Court (2015)"
+      ]
+    },
+    {
+      "name": {
+        "en": "Kamal Ahmed Ansari",
+        "hi": "कमाल अहमद अंसारी"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Tried in MCOCA case (died in custody in 2021)",
+        "hi": "मकोका मामले में मुकदमा (2021 में हिरासत में निधन)"
+      },
+      "status": "Acquitted",
+      "outcome": {
+        "en": "All 12 convictions from 2015 were quashed and set aside by the Bombay High Court on 21 July 2025.",
+        "hi": "21 जुलाई 2025 को बॉम्बे उच्च न्यायालय ने 2015 की सभी 12 दोषसिद्धियाँ रद्द कर दीं।"
+      },
+      "sources": [
+        "Bombay High Court Judgment (21 Jul 2025)"
+      ]
+    }
+  ]
+}

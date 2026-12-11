@@ -1,0 +1,354 @@
+{
+  "id": "2016-pathankot",
+  "slug": "2016-pathankot",
+  "title": {
+    "en": "2016 Pathankot Air Force Station Attack",
+    "hi": "2016 पठानकोट वायुसेना अड्डा हमला"
+  },
+  "date": "2016-01-02",
+  "endDate": "2016-01-05",
+  "time": "03:30 IST",
+  "location": {
+    "exactLocation": {
+      "en": "Pathankot Air Force Station",
+      "hi": "पठानकोट वायुसेना स्टेशन"
+    },
+    "city": {
+      "en": "Pathankot",
+      "hi": "पठानकोट"
+    },
+    "state": {
+      "en": "Punjab",
+      "hi": "पंजाब"
+    },
+    "lat": 32.2338,
+    "lng": 75.6346
+  },
+  "type": "Fidayeen / Siege",
+  "summary": {
+    "en": "Heavily armed militants attacked the Pathankot Air Force Station in Punjab; seven security personnel were killed defending the base and four attackers were neutralized.",
+    "hi": "पंजाब के पठानकोट वायुसेना स्टेशन पर हथियारबंद आतंकवादियों ने हमला किया; अड्डे की रक्षा में सात सुरक्षाकर्मी शहीद हुए और चार हमलावर मारे गए।"
+  },
+  "timeline": [
+    {
+      "time": "2 Jan, ~03:30 IST",
+      "title": {
+        "en": "Militants breach perimeter",
+        "hi": "आतंकवादियों द्वारा परिसर में प्रवेश"
+      },
+      "description": {
+        "en": "Armed attackers infiltrate the Air Force Station; Defence Security Corps and Garud commandos engage them before they can reach aircraft assets.",
+        "hi": "हथियारबंद हमलावरों ने वायुसेना स्टेशन में प्रवेश किया; डीएससी और गरुड़ कमांडो ने विमानों तक पहुँचने से पहले ही उन्हें रोका।"
+      }
+    },
+    {
+      "time": "2–5 Jan",
+      "title": {
+        "en": "Combing and clearance operations",
+        "hi": "तलाशी एवं सफाई अभियान"
+      },
+      "description": {
+        "en": "NSG, Army, and IAF personnel conduct multi-day clearance operations; all four attackers confirmed by NIA DNA profiling are neutralized.",
+        "hi": "एनएसजी, सेना और वायुसेना ने बहु-दिवसीय अभियान चलाकर सभी चार हमलावरों को मार गिराया।"
+      }
+    }
+  ],
+  "casualties": {
+    "securityPersonnel": {
+      "exact": 7,
+      "note": {
+        "en": "1 NSG Lt. Col., 1 IAF Garud Commando, and 5 Defence Security Corps (DSC) personnel.",
+        "hi": "1 एनएसजी लेफ्टिनेंट कर्नल, 1 वायुसेना गरुड़ कमांडो और 5 डीएससी कर्मी।"
+      }
+    },
+    "attackers": {
+      "exact": 4
+    },
+    "injured": {
+      "min": 37,
+      "max": 38
+    }
+  },
+  "responsibility": {
+    "name": {
+      "en": "Jaish-e-Mohammed (JeM)",
+      "hi": "जैश-ए-मोहम्मद (JeM)"
+    },
+    "status": "Alleged",
+    "details": {
+      "en": "The NIA chargesheet (December 2016) named Jaish-e-Mohammed chief Masood Azhar and three other Pakistan-based handlers.",
+      "hi": "एनआईए के आरोपपत्र (दिसंबर 2016) में जैश-ए-मोहम्मद प्रमुख मसूद अजहर और तीन अन्य हैंडलरों को नामजद किया गया।"
+    }
+  },
+  "legal": {
+    "investigation": {
+      "en": "Investigated by the National Investigation Agency (NIA), which filed a 101-page chargesheet in Mohali on 19 December 2016 naming Masood Azhar, Abdul Rauf Asghar, Shahid Latif, and Kashif Jan.",
+      "hi": "एनआईए ने जाँच कर 19 दिसंबर 2016 को मोहाली में 101 पृष्ठों का आरोपपत्र दाखिल किया।"
+    },
+    "statusAsOf": "2016-12-19"
+  },
+  "heroes": [
+    {
+      "name": {
+        "en": "Lt. Col. Niranjan E.K.",
+        "hi": "लेफ्टिनेंट कर्नल निरंजन ई.के."
+      },
+      "role": {
+        "en": "NSG Bomb Disposal Squad",
+        "hi": "एनएसजी बम निरोधक दस्ता"
+      },
+      "honour": {
+        "en": "Shaurya Chakra (Posthumous)",
+        "hi": "शौर्य चक्र (मरणोपरांत)"
+      },
+      "photo": {
+        "src": "/images/heroes/niranjan-ek.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Corporal Gursewak Singh",
+        "hi": "कॉर्पोरल गुरसेवक सिंह"
+      },
+      "role": {
+        "en": "IAF Garud Commando",
+        "hi": "भारतीय वायुसेना गरुड़ कमांडो"
+      },
+      "photo": {
+        "src": "/images/heroes/gursewak-singh.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Subedar Major (Hony Capt) Fateh Singh",
+        "hi": "सूबेदार मेजर (मानद कैप्टन) फतेह सिंह"
+      },
+      "role": {
+        "en": "Defence Security Corps (DSC)",
+        "hi": "डिफेंस सिक्योरिटी कोर (DSC)"
+      },
+      "photo": {
+        "src": "/images/heroes/fateh-singh.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Havildar Jagdish Chand",
+        "hi": "हवलदार जगदीश चंद"
+      },
+      "role": {
+        "en": "Defence Security Corps (DSC)",
+        "hi": "डिफेंस सिक्योरिटी कोर (DSC)"
+      },
+      "honour": {
+        "en": "Kirti Chakra (Posthumous)",
+        "hi": "कीर्ति चक्र (मरणोपरांत)"
+      }
+    },
+    {
+      "name": {
+        "en": "Havildar Kulwant Singh",
+        "hi": "हवलदार कुलवंत सिंह"
+      },
+      "role": {
+        "en": "Defence Security Corps (DSC)",
+        "hi": "डिफेंस सिक्योरिटी कोर (DSC)"
+      },
+      "photo": {
+        "src": "/images/heroes/kulwant-singh.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Lance Naik Mool Raj",
+        "hi": "लांस नायक मूल राज"
+      },
+      "role": {
+        "en": "Defence Security Corps (DSC)",
+        "hi": "डिफेंस सिक्योरिटी कोर (DSC)"
+      },
+      "photo": {
+        "src": "/images/heroes/mool-raj.jpg",
+        "credit": "Honourpoint Foundation",
+        "licence": "Archive Tribute"
+      }
+    },
+    {
+      "name": {
+        "en": "Havildar Mohit Chand",
+        "hi": "हवलदार मोहित चंद"
+      },
+      "role": {
+        "en": "Defence Security Corps (DSC)",
+        "hi": "डिफेंस सिक्योरिटी कोर (DSC)"
+      }
+    }
+  ],
+  "aftermath": {
+    "en": "Led to a comprehensive security audit of all Indian Air Force and military installations.",
+    "hi": "सभी भारतीय वायुसेना और सैन्य ठिकानों की सुरक्षा व्यवस्था की व्यापक समीक्षा की गई।"
+  },
+  "images": [
+    {
+      "src": "/images/2016-pathankot/pathankot-station.jpg",
+      "alt": {
+        "en": "Pathankot Junction in Punjab",
+        "hi": "पंजाब में पठानकोट जंक्शन"
+      },
+      "caption": {
+        "en": "Pathankot, Punjab — location of the January 2016 Air Force Station attack.",
+        "hi": "पठानकोट, पंजाब — जनवरी 2016 के वायुसेना अड्डे पर हमले का शहर।"
+      },
+      "credit": "Dr. Chinchu C.",
+      "licence": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pathankot_Junction_railway_station.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIA Files Chargesheet in Pathankot Airbase Attack Case (December 2016)",
+      "publisher": "The Hindu",
+      "url": "https://www.thehindu.com/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "2016 Pathankot attack — Timeline and Casualties",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2016_Pathankot_attack",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "lastVerified": "2026-12-08",
+  "verified": true,
+  "people": [
+    {
+      "name": {
+        "en": "Nasir Hussain",
+        "hi": "नासिर हुसैन"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Attacker (identified via NIA DNA profiling)",
+        "hi": "हमलावर (एनआईए डीएनए जांच द्वारा पहचान)"
+      },
+      "organisation": {
+        "en": "Jaish-e-Mohammed (JeM)",
+        "hi": "जैश-ए-मोहम्मद (JeM)"
+      },
+      "status": "Killed during attack",
+      "sources": [
+        "NIA Chargesheet (19 Dec 2016)"
+      ]
+    },
+    {
+      "name": {
+        "en": "Hafiz Abu Bakar",
+        "hi": "हाफिज अबू बकर"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Attacker (identified via NIA DNA profiling)",
+        "hi": "हमलावर (एनआईए डीएनए जांच द्वारा पहचान)"
+      },
+      "organisation": {
+        "en": "Jaish-e-Mohammed (JeM)",
+        "hi": "जैश-ए-मोहम्मद (JeM)"
+      },
+      "status": "Killed during attack",
+      "sources": [
+        "NIA Chargesheet (19 Dec 2016)"
+      ]
+    },
+    {
+      "name": {
+        "en": "Umar Farooq",
+        "hi": "उमर फारूक"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Attacker (identified via NIA DNA profiling)",
+        "hi": "हमलावर (एनआईए डीएनए जांच द्वारा पहचान)"
+      },
+      "organisation": {
+        "en": "Jaish-e-Mohammed (JeM)",
+        "hi": "जैश-ए-मोहम्मद (JeM)"
+      },
+      "status": "Killed during attack",
+      "sources": [
+        "NIA Chargesheet (19 Dec 2016)"
+      ]
+    },
+    {
+      "name": {
+        "en": "Abdul Qayum",
+        "hi": "अब्दुल कय्यूम"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Attacker (identified via NIA DNA profiling)",
+        "hi": "हमलावर (एनआईए डीएनए जांच द्वारा पहचान)"
+      },
+      "organisation": {
+        "en": "Jaish-e-Mohammed (JeM)",
+        "hi": "जैश-ए-मोहम्मद (JeM)"
+      },
+      "status": "Killed during attack",
+      "sources": [
+        "NIA Chargesheet (19 Dec 2016)"
+      ]
+    },
+    {
+      "name": {
+        "en": "Maulana Masood Azhar",
+        "hi": "मौलाना मसूद अजहर"
+      },
+      "aliases": [
+        "Masood Azhar"
+      ],
+      "role": {
+        "en": "Named mastermind in NIA chargesheet",
+        "hi": "एनआईए आरोपपत्र में नामित मुख्य साजिशकर्ता"
+      },
+      "organisation": {
+        "en": "Jaish-e-Mohammed (JeM)",
+        "hi": "जैश-ए-मोहम्मद (JeM)"
+      },
+      "status": "Absconding/Wanted",
+      "sources": [
+        "NIA Chargesheet (19 Dec 2016)"
+      ],
+      "photo": {
+        "src": "/images/people/masood-azhar.jpg",
+        "credit": "User-supplied archival portrait",
+        "licence": "Archive Record"
+      }
+    },
+    {
+      "name": {
+        "en": "Abdul Rauf Asghar",
+        "hi": "अब्दुल रऊफ असगर"
+      },
+      "aliases": [],
+      "role": {
+        "en": "Named handler in NIA chargesheet",
+        "hi": "एनआईए आरोपपत्र में नामित हैंडलर"
+      },
+      "organisation": {
+        "en": "Jaish-e-Mohammed (JeM)",
+        "hi": "जैश-ए-मोहम्मद (JeM)"
+      },
+      "status": "Absconding/Wanted",
+      "sources": [
+        "NIA Chargesheet (19 Dec 2016)"
+      ]
+    }
+  ]
+}

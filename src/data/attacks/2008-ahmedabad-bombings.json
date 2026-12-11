@@ -1,0 +1,93 @@
+{
+  "id": "2008-ahmedabad-bombings",
+  "slug": "2008-ahmedabad-bombings",
+  "title": {
+    "en": "2008 Ahmedabad Serial Bombings",
+    "hi": "2008 अहमदाबाद सिलसिलेवार बम धमाके"
+  },
+  "date": "2008-07-26",
+  "time": "18:45 IST",
+  "location": {
+    "exactLocation": {
+      "en": "21 locations across Ahmedabad including Civil Hospital, L.G. Hospital, Maninagar, and AMTS buses",
+      "hi": "सिविल अस्पताल, एल.जी. अस्पताल, मणिनगर और एएमटीएस बसों सहित अहमदाबाद के 21 स्थान"
+    },
+    "city": { "en": "Ahmedabad", "hi": "अहमदाबाद" },
+    "state": { "en": "Gujarat", "hi": "गुजरात" },
+    "lat": 23.0225,
+    "lng": 72.5714
+  },
+  "type": "Bombing",
+  "summary": {
+    "en": "Twenty-one coordinated bomb blasts struck Ahmedabad within 70 minutes on 26 July 2008, including at hospitals treating initial victims, killing 56 people and injuring over 200.",
+    "hi": "26 जुलाई 2008 को 70 मिनट के भीतर अहमदाबाद में 21 समन्वित बम विस्फोट हुए, जिनमें अस्पतालों को भी निशाना बनाया गया; 56 लोगों की मृत्यु हुई और 200 से अधिक घायल हुए।"
+  },
+  "timeline": [
+    {
+      "time": "26 Jul, 18:45–19:55 IST",
+      "title": { "en": "21 blasts across markets, buses, and hospitals", "hi": "बाजारों, बसों और अस्पतालों में 21 विस्फोट" },
+      "description": {
+        "en": "Initial blasts hit commercial areas and municipal buses, followed by explosions inside Civil Hospital and L.G. Hospital premises as wounded victims arrived.",
+        "hi": "बाजारों और बसों के बाद घायल मरीजों को ले जाए जाने के दौरान सिविल अस्पताल और एल.जी. अस्पताल परिसर में भी विस्फोट हुए।"
+      }
+    }
+  ],
+  "casualties": {
+    "totalVictimsKilled": { "exact": 56 },
+    "injured": { "min": 200, "max": 240 }
+  },
+  "responsibility": {
+    "name": { "en": "Indian Mujahideen / SIMI", "hi": "इंडियन मुजाहिदीन / सिमी" },
+    "status": "Court-proven",
+    "details": {
+      "en": "In February 2022, a special court convicted 49 accused (38 sentenced to death, 11 to life imprisonment) and acquitted 28–29 others; the Gujarat High Court subsequently confirmed the verdict.",
+      "hi": "फरवरी 2022 में विशेष अदालत ने 49 आरोपियों को दोषी ठहराया (38 को मृत्युदंड, 11 को आजीवन कारावास) और 28–29 को बरी किया; गुजरात उच्च न्यायालय ने फैसले की पुष्टि की।"
+    }
+  },
+  "legal": {
+    "investigation": {
+      "en": "Investigated by Gujarat Police Crime Branch and ATS.",
+      "hi": "गुजरात पुलिस क्राइम ब्रांच और एटीएस द्वारा जाँच की गई।"
+    },
+    "trial": {
+      "en": "Special designated court tried 78 accused over 13 years; convicted 49 and acquitted 28–29 on 8 February 2022.",
+      "hi": "विशेष अदालत ने 13 वर्षों तक 78 आरोपियों पर मुकदमा चलाया; 8 फरवरी 2022 को 49 को दोषी और 28–29 को बरी किया।"
+    },
+    "verdict": {
+      "en": "On 18 February 2022, 38 convicts were sentenced to death and 11 to life imprisonment; Gujarat High Court upheld the convictions and sentences.",
+      "hi": "18 फरवरी 2022 को 38 दोषियों को मृत्युदंड और 11 को आजीवन कारावास सुनाया गया; गुजरात उच्च न्यायालय ने सजा बरकरार रखी।"
+    },
+    "statusAsOf": "2024-01-01"
+  },
+  "heroes": [],
+  "people": [],
+  "images": [
+    {
+      "src": "/images/2008-ahmedabad-bombings/ahmedabad-city.jpg",
+      "alt": { "en": "Ahmedabad, Gujarat", "hi": "अहमदाबाद, गुजरात" },
+      "caption": {
+        "en": "Ahmedabad, Gujarat — site of the 26 July 2008 serial bombings.",
+        "hi": "अहमदाबाद, गुजरात — 26 जुलाई 2008 के सिलसिलेवार धमाकों का शहर।"
+      },
+      "credit": "Chintan Varma",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sabarmati_Riverfront_Ahmedabad.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2008 Ahmedabad bombings — Overview & Special Court Verdict",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2008_Ahmedabad_bombings",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Special Court & Gujarat High Court Rulings on 2008 Ahmedabad Blasts",
+      "publisher": "The Hindu",
+      "url": "https://www.thehindu.com/",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "lastVerified": "2026-12-08",
+  "verified": true
+}
