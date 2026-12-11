@@ -2,6 +2,34 @@
 
 A factual, bilingual (English + Hindi) digital archive and memorial documenting major terrorist attacks in India.
 
+**Live Website:**
+- **English:** https://smriti-olive.vercel.app/en
+- **Hindi (हिन्दी):** https://smriti-olive.vercel.app/hi
+
+---
+
+## Archive Highlights
+
+| 2008 Mumbai (26/11) | 2001 Parliament Attack | 2019 Pulwama (NH 44) |
+| :---: | :---: | :---: |
+| ![2008 Mumbai 26/11](public/images/2008-mumbai-26-11/taj-mahal-palace.jpg) | ![2001 Parliament Attack](public/images/2001-parliament-attack/sansad-bhavan.jpg) | ![2019 Pulwama](public/images/2019-pulwama/nh44-jammu-srinagar.jpg) |
+| [View Record](https://smriti-olive.vercel.app/en/attacks/2008-mumbai-26-11) | [View Record](https://smriti-olive.vercel.app/en/attacks/2001-parliament-attack) | [View Record](https://smriti-olive.vercel.app/en/attacks/2019-pulwama) |
+
+| 2025 Pahalgam | 2025 Delhi Red Fort | 2008 Jaipur |
+| :---: | :---: | :---: |
+| ![2025 Pahalgam](public/images/2025-pahalgam/pahalgam-baisaran-path.jpg) | ![2025 Delhi Red Fort](public/images/2025-delhi-red-fort-blast/red-fort-delhi.jpg) | ![2008 Jaipur](public/images/2008-jaipur-blasts/hawa-mahal-jaipur.jpg) |
+| [View Record](https://smriti-olive.vercel.app/en/attacks/2025-pahalgam) | [View Record](https://smriti-olive.vercel.app/en/attacks/2025-delhi-red-fort-blast) | [View Record](https://smriti-olive.vercel.app/en/attacks/2008-jaipur-blasts) |
+
+---
+
+## Key Features
+- **Bilingual (English + Hindi)**: Full static generation across `/en` and `/hi` routes.
+- **Explore & Search**: Fuse.js search, multi-facet filters (year, state, type, organisation, legal status), sorting, Card/Table views, shareable filter URLs, and CSV/JSON open data export.
+- **Interactive Map**: Clustered Leaflet map with local India state boundaries and direct Google Maps coordinate links.
+- **Statistics**: Recharts visualizations by decade, state, and attack type.
+- **Memorial Roll**: Searchable tribute to fallen security personnel and victims.
+- **Judicial Accuracy**: Strict separation of *Court-proven*, *Claimed*, *Alleged*, *Unsolved*, and *Acquitted* records.
+
 ## Tech Stack
 - **Framework**: Next.js 16 (App Router, Static Generation)
 - **Language**: TypeScript + Zod schema validation

@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { getAllAttacks } from "@/lib/data";
 import { locales } from "@/lib/i18n";
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://smriti.example.org";
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://smriti-olive.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const attacks = getAllAttacks();
